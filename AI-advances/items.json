@@ -1,6 +1,45 @@
 {
-  "updated": "2026-11-14",
+  "updated": "2026-11-21",
   "items": [
+    {
+      "id": "samsung-intelligent-eyewear",
+      "name": "Samsung Intelligent Eyewear",
+      "org": "Samsung",
+      "kind": "device",
+      "status": "Announced",
+      "date": "2026-11-12",
+      "dateNote": "announced",
+      "added": "2026-11-21",
+      "summary": "Gemini AI glasses without a display, made with Warby Parker and Gentle Monster: 12 MP camera, open-ear speakers, about 41 g. From $395, on sale 10 December in the US and South Korea.",
+      "why": "Can record what a participant sees and give spoken prompts during a field study; not sold in Germany yet.",
+      "link": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Product page", "url": "https://www.samsung.com/us/intelligent-eyewear/", "icon": "page" }
+      ],
+      "img": "https://img.us.news.samsung.com/us/wp-content/uploads/2026/11/11171403/jinjugentle-717x630.png",
+      "imgAlt": "Samsung Intelligent Eyewear in a Gentle Monster frame",
+      "credit": "Picture: Samsung Newsroom"
+    },
+    {
+      "id": "kling-4",
+      "name": "Kling 4.0",
+      "org": "Kling AI (Kuaishou)",
+      "kind": "video",
+      "date": "2026-09-30",
+      "dateNote": "launched",
+      "added": "2026-11-21",
+      "summary": "Generates 3 to 30 seconds of video with stereo sound in one pass, from text, up to 10 keyframes and up to 15 references (images, clips, characters with their own voice). 4K output is announced.",
+      "why": "Fixed characters and keyframes let a lab make versions of one scene that differ in a single detail.",
+      "link": "https://kling.ai/blog/kling40-kling-visual-realism-creative-control-introducing-storytelling",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Model page", "url": "https://kling.ai/feature/kling-4-ai-video-generation", "icon": "page" }
+      ],
+      "img": "https://static-49.klingai-cdn-aws.com/kling-blog/file/769c0ddc905af1fee870db0a87d343a66a134714ed17c3cf1309c082b57bd4dc.png?x-oss-process=image/resize,w_1200",
+      "imgAlt": "Kling 4.0 announcement banner",
+      "credit": "Picture: banner from Kling AI's official Kling 4.0 announcement"
+    },
     {
       "id": "frameboy",
       "name": "Frameboy (Atlas in real time)",
@@ -79,17 +118,19 @@
       "name": "Genie 4",
       "org": "Google DeepMind",
       "kind": "world",
-      "status": "Preview",
-      "date": "2026-10-27",
+      "date": "2026-11-18",
+      "dateNote": "in Project Genie since",
       "added": "2026-10-28",
-      "summary": "Generates worlds from text or an image in real time, now with sound and dialogue. Typed instructions change the weather, the camera or who is in the scene as you explore.",
-      "why": "A participant can act inside a scene that keeps responding, instead of watching a fixed clip.",
-      "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "summary": "Generates worlds from text or an image in real time (720p, 24 fps) with sound and dialogue; typed instructions change weather or characters as you go. Open to Google AI Ultra subscribers and in the Gemini API.",
+      "why": "A participant can act in a scene that keeps responding; the API lets a lab script worlds. Access in Germany unconfirmed.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
       "linkLabel": "Announcement",
       "links": [
+        { "label": "Genie 4 in the Gemini API", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/", "icon": "code" },
+        { "label": "Research post", "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/", "icon": "paper" },
         { "label": "Model page", "url": "https://deepmind.google/models/genie/", "icon": "page" },
         { "label": "Watch the video", "url": "https://www.youtube.com/watch?v=sFfPkUJd_Jk", "icon": "play" },
-        { "label": "Join the waitlist (research preview)", "url": "https://forms.gle/WQnSNEM3omF7Uruu7", "icon": "form" }
+        { "label": "Try Project Genie", "url": "https://labs.google/projectgenie", "icon": "world" }
       ],
       "img": "https://i.ytimg.com/vi/sFfPkUJd_Jk/maxres1.jpg",
       "imgAlt": "Frame from Google DeepMind's Genie 4 video: a crowned crane walks across snow while a text prompt is typed into the world, with the W A S D keys shown",
