@@ -1,6 +1,63 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-11-28",
   "items": [
+    {
+      "id": "movieroll",
+      "name": "MovieRoll",
+      "org": "Tencent Hunyuan",
+      "kind": "video",
+      "date": "2026-11-16",
+      "added": "2026-11-28",
+      "summary": "Open model that rolls out one continuous video window by window, from text or an image, at 480p; 30 s or 60 s clips, with a new prompt for each event. Built on HunyuanVideo 1.5.",
+      "why": "Open weights allow exact replication, but the licence excludes the EU and UK, so labs in Germany cannot use it.",
+      "link": "https://github.com/Tencent-Hunyuan/MovieRoll",
+      "linkLabel": "GitHub",
+      "links": [
+        { "label": "Paper", "url": "https://arxiv.org/abs/2611.21339", "icon": "paper" },
+        { "label": "Project page", "url": "https://tencent-hunyuan.github.io/MovieRoll/", "icon": "page" },
+        { "label": "Model on Hugging Face", "url": "https://huggingface.co/yunyangge/MovieRoll", "icon": "code" }
+      ]
+    },
+    {
+      "id": "gemini-live-avatar",
+      "name": "Gemini 3.8 Live with Live Avatar",
+      "org": "Google",
+      "kind": "people",
+      "date": "2026-09-24",
+      "added": "2026-11-28",
+      "summary": "Gives Gemini's real-time voice model a face that lip-syncs, reacts and takes turns, in 97 languages, while seeing the camera or screen. Preset avatars; custom ones by allowlist.",
+      "why": "A scripted conversation partner a participant can talk to face to face; offered in Gemini Enterprise with an EU endpoint.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar/",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Generally available on Google Cloud", "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-8-live-with-live-avatar-is-now-generally-available", "icon": "page" },
+        { "label": "Live API docs", "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/live-api", "icon": "code" },
+        { "label": "Model card", "url": "https://deepmind.google/models/model-cards/gemini-3-8-audio/", "icon": "paper" }
+      ],
+      "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Slide_16_9_-_37.width-1300.png",
+      "imgAlt": "Picture from Google's Gemini 3.8 Live with Live Avatar announcement",
+      "credit": "Picture: Google's Live Avatar announcement"
+    },
+    {
+      "id": "gwm-worlds-2",
+      "name": "GWM Worlds 2",
+      "org": "Runway",
+      "kind": "world",
+      "status": "Research preview",
+      "date": "2026-09-03",
+      "dateNote": "announced",
+      "added": "2026-11-28",
+      "summary": "Streams a world as continuous 720p video at 24 fps with sound, with no fixed session length. Text actions and camera moves steer it, and several people can share one world.",
+      "why": "Lets several participants act in the same generated scene at once; access only through Runway's sales team for now.",
+      "link": "https://runway.com/research/introducing-gwm-worlds-2",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Runway API docs", "url": "https://docs.dev.runwayml.com/", "icon": "code" }
+      ],
+      "img": "https://d3phaj0sisr2ct.cloudfront.net/site/research/gwm-worlds-2/images/gwm-worlds-2-card.webp",
+      "imgAlt": "GWM Worlds 2 announcement picture from Runway",
+      "credit": "Picture: Runway's GWM Worlds 2 announcement"
+    },
     {
       "id": "samsung-intelligent-eyewear",
       "name": "Samsung Intelligent Eyewear",
