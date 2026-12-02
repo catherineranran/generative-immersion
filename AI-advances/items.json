@@ -1,6 +1,41 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "id": "seedance-space",
+      "name": "Seedance Space",
+      "org": "ByteDance Seed",
+      "kind": "video",
+      "date": "2026-12-02",
+      "added": "2026-12-02",
+      "summary": "Immersive video model built on Seedance 2.5: it makes 180° 3D video that surrounds the viewer in a headset. Ships in China on PICO Space Pro, where PICO Story turns one sentence into an immersive scene.",
+      "why": "A participant could stand inside a generated scene, in depth, rather than watch it on a flat screen; for now only on PICO's headset in China.",
+      "link": "https://www.picoxr.com/cn/products/pico-space-pro",
+      "linkLabel": "PICO Space Pro page (Chinese)",
+      "links": [
+        { "label": "Seedance 2.5, the model it builds on", "url": "https://seed.bytedance.com/en/seedance2_5", "icon": "page" }
+      ],
+      "img": "https://lf16-statics.picovr.com/obj/pico-fe-sg/official-website/static/image/dreamland.97d54229a2.webp",
+      "imgAlt": "Lavender dunes under a pale sky, an example scene on PICO's page for PICO Story, which runs on Seedance Space",
+      "credit": "Picture: PICO"
+    },
+    {
+      "id": "pico-space-pro",
+      "name": "PICO Space Pro",
+      "org": "PICO (ByteDance)",
+      "kind": "device",
+      "date": "2026-12-02",
+      "dateNote": "on sale in China since",
+      "added": "2026-12-02",
+      "summary": "Mixed-reality headset of 264 g with a 4K micro-OLED screen per eye (3,875 PPI), eye tracking and varifocal lenses, wired to a separate unit with the chips and battery. From 15,999 yuan in China; no date yet elsewhere.",
+      "why": "Sharp enough for fine detail such as faces in generated scenes, and it plays Seedance Space's immersive videos; not sold outside China yet.",
+      "link": "https://www.picoxr.com/cn/products/pico-space-pro",
+      "linkLabel": "Product page (Chinese)",
+      "links": [],
+      "img": "https://lf16-statics.picovr.com/obj/pico-fe-sg/official-website/static/image/hero.e8c588fe96.webp",
+      "imgAlt": "A hand holding the PICO Space Pro headset against a dark background",
+      "credit": "Picture: PICO"
+    },
     {
       "id": "movieroll",
       "name": "MovieRoll",
