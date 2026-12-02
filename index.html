@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=29">
+  <link rel="stylesheet" href="assets/site.css?v=30">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -120,9 +120,9 @@
           <div class="sec-intro">
             <p>Three lines of development meet here.</p>
             <ol class="intro-lines">
-              <li><span class="k1">01</span>Video models hold a scene together with sound.</li>
-              <li><span class="k2">02</span>Real-time world models generate a space as you move through it.</li>
-              <li><span class="k3">03</span>3D world models build one that can be kept and shown again.</li>
+              <li><span class="k1">01</span>Video generation holds a fixed scene together with sound.</li>
+              <li><span class="k2">02</span>Interactive environments, from 3D scenes to real-time world models, let people move through a space and act in it.</li>
+              <li><span class="k3">03</span>Virtual humans and conversational agents talk and react within a defined encounter.</li>
             </ol>
           </div>
         </header>
@@ -146,7 +146,8 @@
             <header class="strand-head">
               <div>
                 <span class="strand-num">01</span>
-                <h3 id="s1-title">Video models</h3>
+                <h3 id="s1-title">Video generation</h3>
+                <span class="strand-sub">Generated fixed videos</span>
               </div>
             </header>
             <div class="strand-body">
@@ -191,16 +192,37 @@
             </div>
           </article>
 
-          <!-- 02 worlds -->
+          <!-- 02 interactive environments: 3D scenes and real-time world models (until 2 Dec 2026 two strands) -->
           <article class="strand strand-2 glass" aria-labelledby="s2-title">
             <header class="strand-head">
               <div>
                 <span class="strand-num">02</span>
-                <h3 id="s2-title">Real-time world models</h3>
+                <h3 id="s2-title">Interactive environments</h3>
+                <span class="strand-sub">3D scenes and real-time world models</span>
               </div>
             </header>
             <div class="strand-body">
-              <p class="strand-intro">Generated frame by frame as people move and act, so the scene can respond.</p>
+              <p class="strand-intro">Spaces a participant can move through and act in: built once and kept as a 3D scene, or generated frame by frame as people move and act.</p>
+
+              <h4 class="sub-head">3D scenes</h4>
+              <figure style="margin:0">
+                <div class="media">
+                  <a class="yt" href="https://www.youtube.com/watch?v=UslQB4LUueI" data-yt="UslQB4LUueI" target="_blank" rel="noopener" aria-label="Play Introducing Marble, by World Labs">
+                    <img src="https://i.ytimg.com/vi/UslQB4LUueI/hqdefault.jpg" alt="" loading="lazy">
+                    <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+                    <span class="yt-label">World Labs &middot; Introducing Marble</span>
+                  </a>
+                </div>
+                <figcaption class="cap"><b>Marble</b><span>World Labs</span><span>Nov 2025</span></figcaption>
+              </figure>
+              <p>Marble builds lasting worlds from text, photos, video or a rough layout, to edit and combine, then export as Gaussian splats, meshes or 360&deg; panoramas. Its next versions will run on Atlas, World Labs&rsquo; new world model.</p>
+              <div class="links">
+                <a class="btn small" href="https://www.worldlabs.ai/blog/marble-world-model" target="_blank" rel="noopener">Announcement &#8599;</a>
+                <a class="btn small" href="https://marble.worldlabs.ai" target="_blank" rel="noopener">Open Marble &#8599;</a>
+              </div>
+              <p class="note"><span class="label">For research</span>One saved scene for every participant; props can be swapped between conditions.</p>
+
+              <h4 class="sub-head">Real-time world models</h4>
               <figure style="margin:0">
                 <div class="media">
                   <a class="yt" href="https://www.youtube.com/watch?v=sFfPkUJd_Jk" data-yt="sFfPkUJd_Jk" data-still target="_blank" rel="noopener" aria-label="Play Genie 4: A new generation of world simulation, by Google DeepMind">
@@ -231,44 +253,44 @@
 
               <h4>Also moving</h4>
               <ul class="also">
-                <li><span class="meta">PixVerse &middot; Sep 2026 &middot; try online</span><b><a href="https://pixverse.ai/en/blog/pixverse-introduces-r2-real-time-world-model" target="_blank" rel="noopener">PixVerse R2</a></b> generates a real-time world with sound that remembers what happened in a session.</li>
+                <li><span class="meta">PixVerse &middot; Sep 2026 &middot; real time, try online</span><b><a href="https://pixverse.ai/en/blog/pixverse-introduces-r2-real-time-world-model" target="_blank" rel="noopener">PixVerse R2</a></b> generates a real-time world with sound that remembers what happened in a session.</li>
+                <li><span class="meta">World Labs &middot; Sep 2026 &middot; early access</span><b><a href="https://www.worldlabs.ai/blog/atlas" target="_blank" rel="noopener">Atlas</a></b> makes video, panoramas and Gaussian-splat scenes from text, images or video.</li>
+                <li><span class="meta">Meshy &middot; Aug 2026 &middot; 3D objects</span><b><a href="https://www.meshy.ai/blog/meshy-7-image-to-3d-geometry-alignment" target="_blank" rel="noopener">Meshy 7</a></b> turns one picture into a textured 3D model.</li>
+                <li><span class="meta">Tencent &middot; Apr 2026 &middot; open</span><b><a href="https://github.com/Tencent-Hunyuan/HY-World-2.0" target="_blank" rel="noopener">HY-World 2.0</a></b> makes or rebuilds editable 3D worlds, as meshes or splats.</li>
+                <li><span class="meta">Meta Reality Labs &middot; Nov 2025 &middot; research</span><b><a href="https://www.meta.com/blog/worldgen-3d-world-generation-reality-labs-generative-ai-research/" target="_blank" rel="noopener">WorldGen</a></b> builds walkable 3D worlds from one text prompt.</li>
               </ul>
             </div>
           </article>
 
-          <!-- 03 3D worlds and objects -->
+          <!-- 03 virtual humans and conversational agents (since 2 Dec 2026) -->
           <article class="strand strand-3 glass" aria-labelledby="s3-title">
             <header class="strand-head">
               <div>
                 <span class="strand-num">03</span>
-                <h3 id="s3-title">3D worlds &amp; objects</h3>
+                <h3 id="s3-title">Virtual humans and conversational agents</h3>
               </div>
             </header>
             <div class="strand-body">
-              <p class="strand-intro">Scenes and props built once and kept: the same world for everyone, in a headset.</p>
+              <p class="strand-intro">A generated person who listens, watches and answers in real time, within an encounter the study defines.</p>
               <figure style="margin:0">
                 <div class="media">
-                  <a class="yt" href="https://www.youtube.com/watch?v=UslQB4LUueI" data-yt="UslQB4LUueI" target="_blank" rel="noopener" aria-label="Play Introducing Marble, by World Labs">
-                    <img src="https://i.ytimg.com/vi/UslQB4LUueI/hqdefault.jpg" alt="" loading="lazy">
-                    <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
-                    <span class="yt-label">World Labs &middot; Introducing Marble</span>
-                  </a>
+                  <img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/0_hero_M1Xg5oa.max-700x700.png" alt="Google's picture for Gemini 3.8 Live with Live Avatar: generated faces in video-call windows around the title" loading="lazy">
                 </div>
-                <figcaption class="cap"><b>Marble</b><span>World Labs</span><span>Nov 2025</span></figcaption>
+                <figcaption class="cap"><b>Gemini 3.8 Live with Live Avatar</b><span>Google</span><span>Sep 2026</span><span>generally available</span></figcaption>
               </figure>
-              <p>Marble builds lasting worlds from text, photos, video or a rough layout, to edit and combine, then export as Gaussian splats, meshes or 360&deg; panoramas. Its next versions will run on Atlas, World Labs&rsquo; new world model.</p>
+              <p>Live Avatar gives Gemini&rsquo;s real-time voice model a face that lip-syncs, shows expressions and takes turns, in 97 languages, while it sees the camera or screen and looks things up in the background. Preset avatars are open to every customer, custom ones from a photo by allowlist; generally available in Gemini Enterprise, with an EU endpoint.</p>
               <div class="links">
-                <a class="btn small" href="https://www.worldlabs.ai/blog/marble-world-model" target="_blank" rel="noopener">Announcement &#8599;</a>
-                <a class="btn small" href="https://marble.worldlabs.ai" target="_blank" rel="noopener">Open Marble &#8599;</a>
+                <a class="btn small" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar/" target="_blank" rel="noopener">Announcement &#8599;</a>
+                <a class="btn small" href="https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-8-live-with-live-avatar-is-now-generally-available" target="_blank" rel="noopener">On Google Cloud &#8599;</a>
               </div>
-              <p class="note"><span class="label">For research</span>One saved scene for every participant; props can be swapped between conditions.</p>
+              <p class="note"><span class="label">For research</span>A virtual confederate: the same face, voice and script for every participant, with one cue changed between conditions.</p>
 
               <h4>Also moving</h4>
               <ul class="also">
-                <li><span class="meta">World Labs &middot; Sep 2026 &middot; early access</span><b><a href="https://www.worldlabs.ai/blog/atlas" target="_blank" rel="noopener">Atlas</a></b> makes video, panoramas and Gaussian-splat scenes from text, images or video.</li>
-                <li><span class="meta">Tencent &middot; Apr 2026 &middot; open</span><b><a href="https://github.com/Tencent-Hunyuan/HY-World-2.0" target="_blank" rel="noopener">HY-World 2.0</a></b> makes or rebuilds editable 3D worlds, as meshes or splats.</li>
-                <li><span class="meta">Meshy &middot; Aug 2026 &middot; 3D objects</span><b><a href="https://www.meshy.ai/blog/meshy-7-image-to-3d-geometry-alignment" target="_blank" rel="noopener">Meshy 7</a></b> turns one picture into a textured 3D model.</li>
-                <li><span class="meta">Meta Reality Labs &middot; Nov 2025 &middot; research</span><b><a href="https://www.meta.com/blog/worldgen-3d-world-generation-reality-labs-generative-ai-research/" target="_blank" rel="noopener">WorldGen</a></b> builds walkable 3D worlds from one text prompt.</li>
+                <li><span class="meta">Meta &middot; Nov 2026 &middot; US, in the Muse app</span><b><a href="https://research.meta.ai/blog/bringing-your-muse-to-life" target="_blank" rel="noopener">Muse Realtime Avatar</a></b> answers in under a second with matching face, hands and posture, and can be interrupted.</li>
+                <li><span class="meta">HeyGen &middot; Nov 2026 &middot; scripted video</span><b><a href="https://www.heygen.com/models/heygen-avatar-6" target="_blank" rel="noopener">Avatar 6</a></b> turns a script and audio into a presenter&rsquo;s gestures and lip sync, at 2K; recorded, not live.</li>
+                <li><span class="meta">Alibaba Wan &middot; Jun 2026 &middot; research</span><b><a href="https://arxiv.org/abs/2606.25041" target="_blank" rel="noopener">Wan-Streamer v0.1</a></b> takes in and generates text, sound and video in one stream, about half a second behind the speaker; 192p for now.</li>
+                <li><span class="meta">Tavus &middot; API</span><b><a href="https://www.tavus.io/cvi" target="_blank" rel="noopener">Tavus CVI</a></b> puts a face and voice on an AI agent, with separate models for rendering, perception and turn-taking.</li>
               </ul>
             </div>
           </article>

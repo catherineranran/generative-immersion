@@ -9,7 +9,7 @@ Promoters: Ranran Li (Max Planck Institute for the Study of Crime, Security and 
 
 | Address | File | What it is |
 |---|---|---|
-| `/` | `index.html` | Main page: 01 About, 02 Technology (three strands side by side: Video models, Real-time world models, 3D worlds & objects, and a Follow AI advances button), 03 Ongoing research (perspective paper, two studies, journal outlets link), 04 Promise, 05 People & connect |
+| `/` | `index.html` | Main page: 01 About, 02 Technology (three strands side by side since 2 Dec 2026: Video generation; Interactive environments, with 3D scenes and real-time world models; Virtual humans and conversational agents; and a Follow AI advances button), 03 Ongoing research (perspective paper, two studies, journal outlets link), 04 Promise, 05 People & connect |
 | `/AI-advances/` | `AI-advances/index.html` + `items.json` | AI advances in five horizontal strands (like the Exhibition page on ranranli.net, turned on its side), under the dusk sky |
 | `/position-paper/` | `position-paper/index.html` + `assets/position-paper.js` | Position paper: a password lock (as on ranranli.net/projects/scalable-immersion), then the paper's title, authors and a preview of the Google Doc |
 | `/journals/` | `journals/index.html` | Forwards to the Generative Immersion Journal Atlas on ranranli.net |
@@ -78,8 +78,9 @@ Each project in between is an `article.project`: the figure on the left (`figure
 
 - Seedance 2.5 clips play straight from ByteDance Seed's official announcement (their CDN, `preload="none"` until the strand is near). If a clip ever stops loading, a link to the announcement replaces it.
 - Genie 4 (Google DeepMind, `sFfPkUJd_Jk`) and Marble (World Labs, `UslQB4LUueI`) are YouTube videos from the official channels. The page shows a still and loads the player (youtube-nocookie.com) only when clicked. To swap one, change `href`, `data-yt` and the `img` in `index.html`.
-- A new release can open a strand in a box with a solid edge in the strand's colour and a New tag (`.fresh`): since 2 Dec 2026 Seedance Space (ByteDance Seed's immersive 180° 3D video model, built on Seedance 2.5, shipping in China on PICO Space Pro) opens the Video models strand, above Seedance 2.5.
-- ByteDance's world model has been shown on stage but not released, so it sits in a dashed "not released yet" box (`.pending`) in the World generation strand, with links to the reports. Swap in a video once ByteDance publishes one.
+- A new release can open a strand in a box with a solid edge in the strand's colour and a New tag (`.fresh`): since 2 Dec 2026 Seedance Space (ByteDance Seed's immersive 180° 3D video model, built on Seedance 2.5, shipping in China on PICO Space Pro) opens the Video generation strand, above Seedance 2.5.
+- The Virtual humans and conversational agents strand (since 2 Dec 2026) leads with Google's Gemini 3.8 Live with Live Avatar (picture: the Google Cloud announcement's hero image, hotlinked from storage.googleapis.com at 700 px), then lists Muse Realtime Avatar (Meta), Avatar 6 (HeyGen), Wan-Streamer v0.1 (Alibaba Wan) and Tavus CVI under Also moving.
+- ByteDance's world model has been shown on stage but not released, so it sits in a dashed "not released yet" box (`.pending`) under Real-time world models in the Interactive environments strand, with links to the reports. Swap in a video once ByteDance publishes one.
 
 ## Domain
 

@@ -425,6 +425,9 @@ section { scroll-margin-top: 84px; }
 }
 .strand-num { font: 500 12px var(--mono); letter-spacing: .16em; color: var(--k); }
 .strand-head h3 { margin: 4px 0 0; font: 650 24px/1.15 var(--sans); letter-spacing: -.02em; color: #fff; }
+/* since 2 Dec 2026: a short line under the strand name; the heads keep one height, which the two-line "Virtual humans and conversational agents" sets */
+.strand-sub { display: block; margin-top: 5px; font: 500 12px/1.5 var(--mono); letter-spacing: .04em; color: var(--muted); }
+.strand-head > div { min-height: 5.4rem; }
 .strand-body {
   flex: 1; overflow-y: auto; overscroll-behavior: contain;
   padding: 18px 22px 30px;
@@ -432,6 +435,7 @@ section { scroll-margin-top: 84px; }
 }
 .strand-intro { margin: 0 0 14px; color: var(--ink-2); font-size: 14.5px; line-height: 1.5; }
 .strand-body h4 { margin: 26px 0 10px; font: 500 11.5px/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--k); }
+.strand-intro + .sub-head { margin-top: 18px; }   /* "3D scenes" and "Real-time world models" inside Interactive environments */
 .strand-body p { margin: 10px 0 0; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
 
 .media {
