@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "id": "gemini-4-live",
+      "name": "Gemini 4 Live",
+      "org": "Google",
+      "kind": "people",
+      "status": "Preview",
+      "date": "2026-12-02",
+      "dateNote": "announced",
+      "added": "2026-12-05",
+      "summary": "Google's new real-time voice model: first audio in about 0.39 s, over 3x faster than Gemini 3.8 Live, 2,000+ voices, adjustable thinking, and it can watch a camera or screen. Developer preview.",
+      "why": "A quicker spoken conversation partner, with Live Translate for 70+ languages; preview only, and EU availability not stated.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Live API docs", "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/live-api", "icon": "code" }
+      ],
+      "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+      "imgAlt": "Header picture of Google's Gemini 4 Live and Live Translate announcement",
+      "credit": "Picture: Google's Gemini 4 Live announcement"
+    },
     {
       "id": "seedance-space",
       "name": "Seedance Space",
@@ -253,14 +273,18 @@
       "name": "Atlas",
       "org": "World Labs",
       "kind": "3d",
-      "status": "Early access",
-      "date": "2026-09-01",
+      "date": "2026-11-12",
+      "dateNote": "open to everyone since",
       "added": "2026-10-31",
-      "summary": "World Labs' new world model: from text, images or video it makes camera-controlled video up to a minute long, 360° panoramas, and 3D scenes as Gaussian splats.",
+      "summary": "World Labs' world model: from text, images or video it makes camera-controlled video, 360° panoramas and 3D Gaussian-splat scenes; web tools rebuild, edit and relight scenes, plus an API.",
       "why": "Scenes come out in 3D that can be explored in a headset, and World Labs says Atlas will power future versions of Marble.",
       "link": "https://www.worldlabs.ai/blog/atlas",
       "linkLabel": "Announcement",
-      "links": [],
+      "links": [
+        { "label": "Product page", "url": "https://www.worldlabs.ai/atlas", "icon": "page" },
+        { "label": "Try Atlas", "url": "https://atlas.worldlabs.ai", "icon": "world" },
+        { "label": "API docs", "url": "https://docs.atlas.worldlabs.ai/quickstart", "icon": "code" }
+      ],
       "img": "https://www.worldlabs.ai/images/atlas-og.jpg",
       "imgAlt": "Atlas announcement picture: a figure on a cliff holds up a glass globe of clouds",
       "credit": "Picture: World Labs' Atlas announcement"
