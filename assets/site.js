@@ -90,6 +90,14 @@
     track.addEventListener('scroll', edges, { passive: true });
     window.addEventListener('resize', function () { edges(); place(hovered || current, false); });
     window.addEventListener('scroll', onScroll, { passive: true });
+    // the small tags hanging from the capsule fade once the page scrolls (CSS: .nav-quiet, wider screens only)
+    var quiet = false;
+    function quietTags() {
+      var q = window.scrollY > 48;
+      if (q !== quiet) { quiet = q; root.classList.toggle('nav-quiet', q); }
+    }
+    window.addEventListener('scroll', quietTags, { passive: true });
+    quietTags();
     current = sectionAtTop();
     place(current, false);
     edges();

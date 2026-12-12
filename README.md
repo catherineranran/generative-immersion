@@ -3,7 +3,7 @@
 Website of the Generative Immersion initiative: AI-generated immersive situations as research instruments for the behavioral sciences.
 Live at **https://generative-immersion.com** (GitHub Pages, custom domain in `CNAME`; www redirects to it).
 
-Promoters: Ranran Li (Max Planck Institute for the Study of Crime, Security and Law) and Botao Amber Hu (University of Oxford). Collaborators: Jean-Louis van Gelder (Director, Head of MAXLab Freiburg, Max Planck Institute for the Study of Crime, Security and Law) and Misha Sra (University of California, Santa Barbara; University of Oxford). Future Partners, in plain text after the collaborators: industrial, Tianyi Xiao (PICO Virtual Reality team, ByteDance); impact, Svetlana Chigozie Onye (Director and Head of The Eco-Anxiety Africa Project, SustyVibes) and Yalin Solmaz (filmmaker, curator, thought leader, ex-YouTube); artist, Ala Leresteux (Berlin-based existential artist).
+Promoters: Ranran Li (Max Planck Institute for the Study of Crime, Security and Law) and Botao Amber Hu (University of Oxford). Collaborators: Jean-Louis van Gelder (Director, Head of MAXLab Freiburg, Max Planck Institute for the Study of Crime, Security and Law) and Misha Sra (University of California, Santa Barbara; University of Oxford).
 
 ## Pages
 
@@ -17,7 +17,9 @@ Promoters: Ranran Li (Max Planck Institute for the Study of Crime, Security and 
 
 Addresses are case-sensitive: `/AI-advances/` works, `/ai-advances/` does not.
 
-The navigation has five sections. Small links hang beneath two of them: AI advances and Applications beneath Technology, and Position paper and Journal outlets beneath Research (`.nav-group` > `.nav-sub` > `.nav-subitem`). On wider screens they hang below the capsule as small glass tags on a thread; on phones they sit in the row after their section. On a subpage, mark its small link with `aria-current="page"`; the white thumb then sits on the section it hangs from.
+The navigation has five sections. Small links hang beneath two of them: AI advances and Applications beneath Technology, and Journal outlets beneath Research (`.nav-group` > `.nav-sub` > `.nav-subitem`). On wider screens they hang below the capsule as small glass tags on a thread and fade once the page scrolls (`site.js` sets `.nav-quiet` on `<html>`); hovering or tabbing into the capsule brings them back. On phones they sit in the row after their section. On a subpage, mark its small link with `aria-current="page"`; the white thumb then sits on the section it hangs from.
+
+The position paper page has had no tab since 12 Dec 2026 (Ranran's request). It still opens at `/position-paper/` for those who have the address.
 
 ### Position paper lock
 
