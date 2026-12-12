@@ -195,6 +195,9 @@
     $('#advStrands').innerHTML = STRANDS.map(function (s) { return strand(s, groups[s.k]); }).join('');
     guardCovers($('#advStrands'));
     watchRows();
+    // the strands are drawn after the page loads, so a link to one (e.g. /AI-advances/#strand-world) is followed here
+    var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target) target.scrollIntoView();
   }
 
   document.addEventListener('click', function (e) {

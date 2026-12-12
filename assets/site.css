@@ -377,9 +377,7 @@ section { scroll-margin-top: 84px; }
 }
 .board-hint > span { display: inline-flex; align-items: center; gap: 10px; }
 .board-hint svg { width: 30px; height: 12px; flex: none; opacity: .8; }
-.board-hint .hint-y svg { width: 12px; height: 20px; }
-.board-tools .hint-y, .board-tools.no-x .hint-x, .board-tools.no-x .icon-btn { display: none; }
-.board-tools.no-x .hint-y { display: inline-flex; }
+.board-tools.no-x .board-hint, .board-tools.no-x .icon-btn { display: none; }   /* nothing to scroll sideways: no hint, no arrows */
 .icon-btn {
   display: inline-grid; place-items: center; width: 42px; height: 42px; flex: none;
   border-radius: 50%; border: 1px solid var(--line); cursor: pointer;
@@ -393,7 +391,6 @@ section { scroll-margin-top: 84px; }
 
 .board-wrap {
   --col: calc((min(100vw - 36px, var(--wrap)) - 2 * 18px) / 3);   /* three strands side by side */
-  --colh: min(82vh, 52rem);
   overflow-x: auto; overflow-y: hidden;
   padding: 14px var(--gutter) 30px;
   scroll-padding-inline: var(--gutter);
@@ -409,7 +406,7 @@ section { scroll-margin-top: 84px; }
 
 .strand {
   --k: var(--s1);
-  flex: 0 0 var(--col); width: var(--col); height: var(--colh); min-height: 34rem;
+  flex: 0 0 var(--col); width: var(--col);
   display: flex; flex-direction: column;
   border-radius: 24px; overflow: hidden; scroll-snap-align: start;
   background: var(--glass-deep);
@@ -431,11 +428,9 @@ section { scroll-margin-top: 84px; }
 /* since 2 Dec 2026: a short line under the strand name; the heads keep one height, which the two-line "Virtual humans and conversational agents" sets */
 .strand-sub { display: block; margin-top: 5px; font: 500 12px/1.5 var(--mono); letter-spacing: .04em; color: var(--muted); }
 .strand-head > div { min-height: 5.4rem; }
-.strand-body {
-  flex: 1; overflow-y: auto; overscroll-behavior: contain;
-  padding: 18px 22px 30px;
-  scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--k) 60%, transparent) transparent;
-}
+/* since 12 Dec 2026 a strand has no scrollbar of its own: it shows one featured model, a "More" fold and the newest
+   entries from AI advances, and the three strands stretch to one height with the link to AI advances at the foot */
+.strand-body { flex: 1; padding: 18px 22px 6px; }
 .strand-intro { margin: 0 0 14px; color: var(--ink-2); font-size: 14.5px; line-height: 1.5; }
 .strand-body h4 { margin: 26px 0 10px; font: 500 11.5px/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--k); }
 .strand-intro + .sub-head { margin-top: 18px; }   /* "3D scenes" and "Real-time world models" inside Interactive environments */
@@ -509,6 +504,38 @@ section { scroll-margin-top: 84px; }
 .fresh-title { display: block; margin-top: 6px; font-size: 17px; font-weight: 650; letter-spacing: -.01em; color: #fff; }
 .fresh .note { margin-top: 12px; }
 .fresh .links { margin-top: 14px; }
+
+/* "Latest": the newest entries of the strand's kinds in AI-advances/items.json, filled in by site.js (the page carries a copy) */
+.latest-stamp { color: var(--muted); letter-spacing: .1em; }
+.latest b { display: block; }
+.latest .meta .fresh-tag { margin-right: 7px; }
+.latest .sum { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; margin-top: 1px; }
+@media (max-width: 760px) { .latest .sum { -webkit-line-clamp: 2; line-clamp: 2; } }
+/* more of a strand, folded away */
+.more { margin-top: 20px; }
+.more > summary {
+  display: inline-flex; align-items: center; gap: 9px; cursor: pointer; list-style: none;
+  min-height: 34px; padding: 6px 14px 6px 12px; border-radius: 999px;
+  border: 1px solid var(--line); background: rgba(255, 255, 255, .05);
+  font-size: 13.5px; font-weight: 600; line-height: 1.35; color: #fff;
+  transition: background .2s;
+}
+.more > summary::-webkit-details-marker { display: none; }
+.more > summary::before { content: '+'; flex: none; width: 1ch; font: 500 16px/1 var(--mono); color: var(--k); }
+.more[open] > summary::before { content: '\2212'; }
+.more > summary:hover { background: rgba(255, 255, 255, .11); }
+.more > summary:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.more[open] > summary { margin-bottom: 4px; }
+.more > .sub-head { margin-top: 18px; }
+/* the link to the strand in AI advances, at the foot of each strand */
+.strand-all {
+  display: flex; align-items: center; gap: 8px; margin: 0 22px; padding: 14px 0 18px;
+  border-top: 1px solid color-mix(in srgb, var(--k) 30%, transparent);
+  font-size: 13.5px; font-weight: 650; color: #fff; text-decoration: none;
+}
+.strand-all span[aria-hidden] { transition: transform .25s var(--ease); }
+.strand-all:hover { color: var(--k); }
+.strand-all:hover span[aria-hidden] { transform: translateX(3px); }
 
 /* --------------------------------------------------------------------------
    03 Ongoing research: horizontal cards, figure on the very left
@@ -785,10 +812,10 @@ section { scroll-margin-top: 84px; }
   .hero-title { letter-spacing: -.045em; }
   .define { padding: 4px 20px; }
   .board-tools .icon-btn { display: none; }
-  .board-wrap { --col: min(86vw, 30rem); --colh: auto; }
-  .strand { height: auto; min-height: 0; align-self: flex-start; }
-  .strand-body { overflow: visible; }
-  .board { align-items: flex-start; }
+  /* phones: the strands stack, so no strand leaves an empty screen beside a longer one */
+  .board-wrap { overflow: visible; padding: 14px var(--gutter) 0; scroll-snap-type: none; }
+  .board { flex-direction: column; width: auto; }
+  .strand { flex: none; width: auto; }
   .mini-grid { grid-template-columns: 1fr; }
   .ledger-item { padding: 24px 22px; grid-template-columns: 2.4rem minmax(0, 1fr); }
   .promoters, .collabs, .partners { grid-template-columns: 1fr; }

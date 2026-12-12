@@ -126,7 +126,7 @@
           </div>
         </header>
         <div class="board-tools">
-          <p class="board-hint"><span class="hint-x"><svg viewBox="0 0 30 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h28M5 2 1 6l4 4M25 2l4 4-4 4"/></svg>Scroll sideways through the strands, and down within each one.</span><span class="hint-y"><svg viewBox="0 0 12 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 1v28M2 25l4 4 4-4"/></svg>Scroll down within each strand.</span></p>
+          <p class="board-hint"><span class="hint-x"><svg viewBox="0 0 30 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h28M5 2 1 6l4 4M25 2l4 4-4 4"/></svg>Scroll sideways through the strands.</span></p>
           <a class="btn primary small follow" href="AI-advances/">Follow AI advances <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <button class="icon-btn" type="button" data-board="prev" aria-label="Previous strand" aria-controls="tech-board">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
@@ -137,10 +137,10 @@
         </div>
       </div>
 
-      <div class="board-wrap" id="tech-board" tabindex="0" role="region" aria-label="Technology strands, scrollable sideways">
+      <div class="board-wrap" id="tech-board" tabindex="0" role="region" aria-label="Technology strands">
         <div class="board">
 
-          <!-- 01 video -->
+          <!-- 01 video: one featured model, then the newest entries from AI advances (items.json, filled in by site.js) -->
           <article class="strand strand-1 glass" aria-labelledby="s1-title">
             <header class="strand-head">
               <div>
@@ -151,44 +151,44 @@
             </header>
             <div class="strand-body">
               <p class="strand-intro">The same people, place and sound, held together across long shots.</p>
-              <div class="fresh">
-                <span class="meta"><span class="fresh-tag">New</span>ByteDance Seed &middot; Dec 2026 &middot; on PICO Space Pro, China</span>
-                <b class="fresh-title">Seedance Space</b>
-                <p>An immersive video model built on Seedance 2.5: it makes 180&deg; 3D video that surrounds the viewer in a headset. It ships in China on PICO&rsquo;s new Space Pro headset, where PICO Story turns one sentence into an immersive scene.</p>
-                <p class="note"><span class="label">For research</span>Participants can stand inside a generated scene, in depth, instead of watching it on a flat screen.</p>
-                <div class="links">
-                  <a class="btn small" href="https://www.picoxr.com/cn/products/pico-space-pro" target="_blank" rel="noopener">PICO Space Pro (Chinese) &#8599;</a>
-                </div>
-              </div>
               <figure style="margin:0">
                 <div class="media">
                   <video controls playsinline preload="none" data-fallback="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5" data-src="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8egv8p.mp4#t=0.6" aria-label="Seedance 2.5 demo: one 30-second take that follows a singer from her dressing room to the stage"></video>
                 </div>
-                <figcaption class="cap"><b>Seedance 2.5</b><span>ByteDance Seed</span><span>Jul 2026</span><span>one 30-second take from a text prompt, with sound</span></figcaption>
+                <figcaption class="cap"><b>Seedance 2.5</b><span>ByteDance Seed</span><span data-when="seedance-2-5">Jul 2026</span><span>one 30-second take from a text prompt, with sound</span></figcaption>
               </figure>
               <p>Seedance 2.5 makes up to 30 seconds of video with sound in one pass, and extends a scene with the same characters. It can follow up to 30 images, 10 clips and 10 sound files, or a rough 3D layout for camera and blocking. Edits can change one moment and leave the rest as it was.</p>
               <p class="note"><span class="label">For research</span>Everything stays constant while one element changes: an experimental manipulation.</p>
-
-              <h4>More from the same release</h4>
-              <div class="mini-grid">
-                <figure style="margin:0">
-                  <div class="media">
-                    <video controls playsinline preload="none" data-fallback="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5" data-src="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8athfv.mp4#t=0.6" aria-label="Seedance 2.5 demo: a scene extended over two rounds with the same characters"></video>
-                  </div>
-                  <figcaption class="cap"><b>Extension</b><span>a scene carried on with the same characters, 65 s</span></figcaption>
-                </figure>
-                <figure style="margin:0">
-                  <div class="media">
-                    <video controls playsinline preload="none" data-fallback="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5" data-src="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8avi1f.mp4#t=0.6" aria-label="Seedance 2.5 demo: an untextured 3D render sets the camera, pacing and blocking"></video>
-                  </div>
-                  <figcaption class="cap"><b>Clay-render reference</b><span>a rough 3D layout sets camera and blocking, 31 s</span></figcaption>
-                </figure>
-              </div>
               <div class="links">
                 <a class="btn small" href="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5" target="_blank" rel="noopener">Announcement &#8599;</a>
                 <a class="btn small" href="https://seed.bytedance.com/en/seedance2_5" target="_blank" rel="noopener">Model page &#8599;</a>
               </div>
+              <details class="more">
+                <summary>Two more clips from this release</summary>
+                <div class="mini-grid">
+                  <figure style="margin:0">
+                    <div class="media">
+                      <video controls playsinline preload="none" data-fallback="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5" data-src="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8athfv.mp4#t=0.6" aria-label="Seedance 2.5 demo: a scene extended over two rounds with the same characters"></video>
+                    </div>
+                    <figcaption class="cap"><b>Extension</b><span>a scene carried on with the same characters, 65 s</span></figcaption>
+                  </figure>
+                  <figure style="margin:0">
+                    <div class="media">
+                      <video controls playsinline preload="none" data-fallback="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5" data-src="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8avi1f.mp4#t=0.6" aria-label="Seedance 2.5 demo: an untextured 3D render sets the camera, pacing and blocking"></video>
+                    </div>
+                    <figcaption class="cap"><b>Clay-render reference</b><span>a rough 3D layout sets camera and blocking, 31 s</span></figcaption>
+                  </figure>
+                </div>
+              </details>
+
+              <h4 class="latest-head">Latest<span class="latest-stamp" data-updated> &middot; updated 12 Dec</span></h4>
+              <ul class="also latest" data-latest="video" data-skip="seedance-2-5">
+                <li><span class="meta">Alibaba &middot; Dec 2026</span><b><a href="https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855" target="_blank" rel="noopener">HappyWan</a></b><span class="sum">Alibaba's new Wan video model: clips up to 45 s in one pass, with synced dialogue, music and on-screen text in dozens of languages, guided by up to 70 image, video and audio references.</span></li>
+                <li><span class="meta">ByteDance Seed &middot; Dec 2026</span><b><a href="https://www.picoxr.com/cn/products/pico-space-pro" target="_blank" rel="noopener">Seedance Space</a></b><span class="sum">Immersive video model built on Seedance 2.5: it makes 180° 3D video that surrounds the viewer in a headset. Ships in China on PICO Space Pro, where PICO Story turns one sentence into an immersive scene.</span></li>
+                <li><span class="meta">Tencent Hunyuan &middot; Nov 2026</span><b><a href="https://github.com/Tencent-Hunyuan/MovieRoll" target="_blank" rel="noopener">MovieRoll</a></b><span class="sum">Open model that rolls out one continuous video window by window, from text or an image, at 480p; 30 s or 60 s clips, with a new prompt for each event. Built on HunyuanVideo 1.5.</span></li>
+              </ul>
             </div>
+            <a class="strand-all" href="AI-advances/#strand-video" data-count="video"><span>All <span data-num>6</span> video models in AI advances</span><span aria-hidden="true">&rarr;</span></a>
           </article>
 
           <!-- 02 interactive environments: 3D scenes and real-time world models (until 2 Dec 2026 two strands) -->
@@ -202,26 +202,6 @@
             </header>
             <div class="strand-body">
               <p class="strand-intro">Spaces a participant can move through and act in: built once and kept as a 3D scene, or generated frame by frame as people move and act.</p>
-
-              <h4 class="sub-head">3D scenes</h4>
-              <figure style="margin:0">
-                <div class="media">
-                  <a class="yt" href="https://www.youtube.com/watch?v=UslQB4LUueI" data-yt="UslQB4LUueI" target="_blank" rel="noopener" aria-label="Play Introducing Marble, by World Labs">
-                    <img src="https://i.ytimg.com/vi/UslQB4LUueI/hqdefault.jpg" alt="" loading="lazy">
-                    <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
-                    <span class="yt-label">World Labs &middot; Introducing Marble</span>
-                  </a>
-                </div>
-                <figcaption class="cap"><b>Marble</b><span>World Labs</span><span>Nov 2025</span></figcaption>
-              </figure>
-              <p>Marble builds lasting worlds from text, photos, video or a rough layout, to edit and combine, then export as Gaussian splats, meshes or 360&deg; panoramas. Its next versions will run on Atlas, World Labs&rsquo; new world model.</p>
-              <div class="links">
-                <a class="btn small" href="https://www.worldlabs.ai/blog/marble-world-model" target="_blank" rel="noopener">Announcement &#8599;</a>
-                <a class="btn small" href="https://marble.worldlabs.ai" target="_blank" rel="noopener">Open Marble &#8599;</a>
-              </div>
-              <p class="note"><span class="label">For research</span>One saved scene for every participant; props can be swapped between conditions.</p>
-
-              <h4 class="sub-head">Real-time world models</h4>
               <figure style="margin:0">
                 <div class="media">
                   <a class="yt" href="https://www.youtube.com/watch?v=sFfPkUJd_Jk" data-yt="sFfPkUJd_Jk" data-still target="_blank" rel="noopener" aria-label="Play Genie 4: A new generation of world simulation, by Google DeepMind">
@@ -230,35 +210,52 @@
                     <span class="yt-label yt-label-top">Google DeepMind &middot; Genie 4: a new generation of world simulation</span>
                   </a>
                 </div>
-                <figcaption class="cap"><b>Genie 4</b><span>Google DeepMind</span><span>Oct 2026</span><span>research preview</span></figcaption>
+                <figcaption class="cap"><b>Genie 4</b><span>Google DeepMind</span><span data-when="genie-4">in Project Genie since Nov 2026</span></figcaption>
               </figure>
-              <p>Genie 4 turns a prompt or an image into a world that keeps generating as you move through it, now with sound and dialogue. Typed instructions change the weather, the camera or who walks in. A research preview for now, coming to Project Genie; details can still drift in long sessions.</p>
+              <p>Genie 4 turns a prompt or an image into a world that keeps generating as you move through it, at 720p and 24 frames per second, with sound and dialogue. Typed instructions change the weather or the characters as you go. Since November it is open to Google AI Ultra subscribers in Project Genie, and to developers in the Gemini API.</p>
+              <p class="note"><span class="label">For research</span>The scene can respond to what a participant does.</p>
               <div class="links">
-                <a class="btn small" href="https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/" target="_blank" rel="noopener">Announcement &#8599;</a>
+                <a class="btn small" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/" target="_blank" rel="noopener">Announcement &#8599;</a>
                 <a class="btn small" href="https://deepmind.google/models/genie/" target="_blank" rel="noopener">Model page &#8599;</a>
               </div>
-
-              <div class="pending">
-                <span class="meta">ByteDance &middot; shown Oct 2026 &middot; not released yet</span>
-                <b class="pending-title">ByteDance&rsquo;s world model</b>
-                <p>Shown on stage at a Douyin gala: one sentence became a room to explore with keyboard and mouse, a spoken request added a spoon, and a door led to outer space. No name or release date yet; Bloomberg reported a world model built on Seedance, aimed at Pico headsets.</p>
+              <details class="more">
+                <summary>Two more: Marble and ByteDance</summary>
+                <h4 class="sub-head">3D scenes</h4>
+                <figure style="margin:0">
+                  <div class="media">
+                    <a class="yt" href="https://www.youtube.com/watch?v=UslQB4LUueI" data-yt="UslQB4LUueI" target="_blank" rel="noopener" aria-label="Play Introducing Marble, by World Labs">
+                      <img src="https://i.ytimg.com/vi/UslQB4LUueI/hqdefault.jpg" alt="" loading="lazy">
+                      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+                      <span class="yt-label">World Labs &middot; Introducing Marble</span>
+                    </a>
+                  </div>
+                  <figcaption class="cap"><b>Marble</b><span>World Labs</span><span data-when="marble">Nov 2025</span></figcaption>
+                </figure>
+                <p>Marble builds lasting worlds from text, photos, video or a rough layout, to edit and combine, then export as Gaussian splats, meshes or 360&deg; panoramas. Its next versions will run on Atlas, World Labs&rsquo; new world model.</p>
                 <div class="links">
-                  <a class="btn small" href="https://www.qbitai.com/2026/10/502701.html" target="_blank" rel="noopener">Stage demo, QbitAI (Chinese) &#8599;</a>
-                  <a class="btn small" href="https://technode.com/2026/09/08/bytedance-real-time-spatial-video-model-zhang-yiming/" target="_blank" rel="noopener">Bloomberg, via TechNode &#8599;</a>
+                  <a class="btn small" href="https://www.worldlabs.ai/blog/marble-world-model" target="_blank" rel="noopener">Announcement &#8599;</a>
+                  <a class="btn small" href="https://marble.worldlabs.ai" target="_blank" rel="noopener">Open Marble &#8599;</a>
                 </div>
-              </div>
+                <p class="note"><span class="label">For research</span>One saved scene for every participant; props can be swapped between conditions.</p>
+                <div class="pending">
+                  <span class="meta">ByteDance &middot; shown Oct 2026 &middot; not released yet</span>
+                  <b class="pending-title">ByteDance&rsquo;s world model</b>
+                  <p>Shown on stage at a Douyin gala: one sentence became a room to explore with keyboard and mouse, a spoken request added a spoon, and a door led to outer space. No name or release date yet; Bloomberg reported a world model built on Seedance, aimed at Pico headsets.</p>
+                  <div class="links">
+                    <a class="btn small" href="https://www.qbitai.com/2026/10/502701.html" target="_blank" rel="noopener">Stage demo, QbitAI (Chinese) &#8599;</a>
+                    <a class="btn small" href="https://technode.com/2026/09/08/bytedance-real-time-spatial-video-model-zhang-yiming/" target="_blank" rel="noopener">Bloomberg, via TechNode &#8599;</a>
+                  </div>
+                </div>
+              </details>
 
-              <p class="note"><span class="label">For research</span>The scene can respond to what a participant does.</p>
-
-              <h4>Also moving</h4>
-              <ul class="also">
-                <li><span class="meta">PixVerse &middot; Sep 2026 &middot; real time, try online</span><b><a href="https://pixverse.ai/en/blog/pixverse-introduces-r2-real-time-world-model" target="_blank" rel="noopener">PixVerse R2</a></b> generates a real-time world with sound that remembers what happened in a session.</li>
-                <li><span class="meta">World Labs &middot; Sep 2026 &middot; early access</span><b><a href="https://www.worldlabs.ai/blog/atlas" target="_blank" rel="noopener">Atlas</a></b> makes video, panoramas and Gaussian-splat scenes from text, images or video.</li>
-                <li><span class="meta">Meshy &middot; Aug 2026 &middot; 3D objects</span><b><a href="https://www.meshy.ai/blog/meshy-7-image-to-3d-geometry-alignment" target="_blank" rel="noopener">Meshy 7</a></b> turns one picture into a textured 3D model.</li>
-                <li><span class="meta">Tencent &middot; Apr 2026 &middot; open</span><b><a href="https://github.com/Tencent-Hunyuan/HY-World-2.0" target="_blank" rel="noopener">HY-World 2.0</a></b> makes or rebuilds editable 3D worlds, as meshes or splats.</li>
-                <li><span class="meta">Meta Reality Labs &middot; Nov 2025 &middot; research</span><b><a href="https://www.meta.com/blog/worldgen-3d-world-generation-reality-labs-generative-ai-research/" target="_blank" rel="noopener">WorldGen</a></b> builds walkable 3D worlds from one text prompt.</li>
+              <h4 class="latest-head">Latest<span class="latest-stamp" data-updated> &middot; updated 12 Dec</span></h4>
+              <ul class="also latest" data-latest="world 3d" data-skip="genie-4 marble">
+                <li><span class="meta">World Labs &middot; open to everyone since Nov 2026</span><b><a href="https://www.worldlabs.ai/blog/atlas" target="_blank" rel="noopener">Atlas</a></b><span class="sum">World Labs' world model: from text, images or video it makes camera-controlled video, 360° panoramas and 3D Gaussian-splat scenes; web tools rebuild, edit and relight scenes, plus an API.</span></li>
+                <li><span class="meta">World Labs &middot; Nov 2026 &middot; Research preview</span><b><a href="https://worldlabs.ai/blog/atlas-realtime" target="_blank" rel="noopener">Frameboy (Atlas in real time)</a></b><span class="sum">Streams worlds made by World Labs' Atlas model to the browser at up to 15 frames per second while you steer the camera, starting from a single image. A curated set of scenes is open to try.</span></li>
+                <li><span class="meta">PixVerse &middot; Sep 2026</span><b><a href="https://pixverse.ai/en/blog/pixverse-introduces-r2-real-time-world-model" target="_blank" rel="noopener">PixVerse R2</a></b><span class="sum">A real-time world you move through with the keyboard, with its own sound. Text, images or audio change it mid-session, and it remembers what has happened so far.</span></li>
               </ul>
             </div>
+            <a class="strand-all" href="AI-advances/#strand-world" data-count="world 3d"><span>All <span data-num>8</span> world and 3D models in AI advances</span><span aria-hidden="true">&rarr;</span></a>
           </article>
 
           <!-- 03 virtual humans and conversational agents (since 2 Dec 2026) -->
@@ -275,23 +272,31 @@
                 <div class="media">
                   <img src="https://storage.googleapis.com/gweb-cloudblog-publish/images/0_hero_M1Xg5oa.max-700x700.png" alt="Google's picture for Gemini 3.8 Live with Live Avatar: generated faces in video-call windows around the title" loading="lazy">
                 </div>
-                <figcaption class="cap"><b>Gemini 3.8 Live with Live Avatar</b><span>Google</span><span>Sep 2026</span><span>generally available</span></figcaption>
+                <figcaption class="cap"><b>Gemini 3.8 Live with Live Avatar</b><span>Google</span><span data-when="gemini-live-avatar">Sep 2026</span><span>generally available</span></figcaption>
               </figure>
               <p>Live Avatar gives Gemini&rsquo;s real-time voice model a face that lip-syncs, shows expressions and takes turns, in 97 languages, while it sees the camera or screen and looks things up in the background. Preset avatars are open to every customer, custom ones from a photo by allowlist; generally available in Gemini Enterprise, with an EU endpoint.</p>
+              <p class="note"><span class="label">For research</span>A virtual confederate: the same face, voice and script for every participant, with one cue changed between conditions.</p>
               <div class="links">
                 <a class="btn small" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar/" target="_blank" rel="noopener">Announcement &#8599;</a>
                 <a class="btn small" href="https://cloud.google.com/blog/products/ai-machine-learning/gemini-3-8-live-with-live-avatar-is-now-generally-available" target="_blank" rel="noopener">On Google Cloud &#8599;</a>
               </div>
-              <p class="note"><span class="label">For research</span>A virtual confederate: the same face, voice and script for every participant, with one cue changed between conditions.</p>
 
-              <h4>Also moving</h4>
-              <ul class="also">
-                <li><span class="meta">Meta &middot; Nov 2026 &middot; US, in the Muse app</span><b><a href="https://research.meta.ai/blog/bringing-your-muse-to-life" target="_blank" rel="noopener">Muse Realtime Avatar</a></b> answers in under a second with matching face, hands and posture, and can be interrupted.</li>
-                <li><span class="meta">HeyGen &middot; Nov 2026 &middot; scripted video</span><b><a href="https://www.heygen.com/models/heygen-avatar-6" target="_blank" rel="noopener">Avatar 6</a></b> turns a script and audio into a presenter&rsquo;s gestures and lip sync, at 2K; recorded, not live.</li>
-                <li><span class="meta">Alibaba Wan &middot; Jun 2026 &middot; research</span><b><a href="https://arxiv.org/abs/2606.25041" target="_blank" rel="noopener">Wan-Streamer v0.1</a></b> takes in and generates text, sound and video in one stream, about half a second behind the speaker; 192p for now.</li>
-                <li><span class="meta">Tavus &middot; API</span><b><a href="https://www.tavus.io/cvi" target="_blank" rel="noopener">Tavus CVI</a></b> puts a face and voice on an AI agent, with separate models for rendering, perception and turn-taking.</li>
+              <h4 class="latest-head">Latest<span class="latest-stamp" data-updated> &middot; updated 12 Dec</span></h4>
+              <ul class="also latest" data-latest="people" data-skip="gemini-live-avatar">
+                <li><span class="meta">Shengshu &middot; Dec 2026</span><b><a href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener">Vidu S3 (Avatar and Editing)</a></b><span class="sum">Open-weight real-time video models: Avatar animates a portrait you can talk to, with lip sync, gestures and props; Editing restyles a live camera feed from text or references. 1080p, left- and right-eye views.</span></li>
+                <li><span class="meta">Google &middot; announced Dec 2026 &middot; Preview</span><b><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">Gemini 4 Live</a></b><span class="sum">Google's new real-time voice model: first audio in about 0.39 s, over 3x faster than Gemini 3.8 Live, 2,000+ voices, adjustable thinking, and it can watch a camera or screen. Developer preview.</span></li>
+                <li><span class="meta">Meta &middot; in the US since Nov 2026</span><b><a href="https://research.meta.ai/blog/bringing-your-muse-to-life" target="_blank" rel="noopener">Muse Realtime Avatar</a></b><span class="sum">A talking avatar driven by the same stream as Meta's real-time voice model: you can interrupt it, and it answers in under a second with matching face, hands and posture (448×768, 25 fps).</span></li>
               </ul>
+              <details class="more">
+                <summary>Three more to watch</summary>
+                <ul class="also">
+                  <li><span class="meta">HeyGen &middot; Nov 2026 &middot; scripted video</span><b><a href="https://www.heygen.com/models/heygen-avatar-6" target="_blank" rel="noopener">Avatar 6</a></b> turns a script and audio into a presenter&rsquo;s gestures and lip sync, at 2K; recorded, not live.</li>
+                  <li><span class="meta">Alibaba Wan &middot; Jun 2026 &middot; research</span><b><a href="https://arxiv.org/abs/2606.25041" target="_blank" rel="noopener">Wan-Streamer v0.1</a></b> takes in and generates text, sound and video in one stream, about half a second behind the speaker; 192p for now.</li>
+                  <li><span class="meta">Tavus &middot; API</span><b><a href="https://www.tavus.io/cvi" target="_blank" rel="noopener">Tavus CVI</a></b> puts a face and voice on an AI agent, with separate models for rendering, perception and turn-taking.</li>
+                </ul>
+              </details>
             </div>
+            <a class="strand-all" href="AI-advances/#strand-people" data-count="people"><span>All <span data-num>4</span> virtual people in AI advances</span><span aria-hidden="true">&rarr;</span></a>
           </article>
 
         </div>

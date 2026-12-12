@@ -212,6 +212,62 @@
     state();
   })();
 
+  /* ---------- technology strands: the newest entries from AI advances ----------
+     Each [data-latest] list shows the newest items of its kinds from AI-advances/items.json (newest first, the
+     featured model in data-skip left out); [data-when] captions, [data-num] counts and [data-updated] follow the
+     file too. The weekly update of items.json keeps the main page current; the copy in the page stays if the file
+     cannot be read. */
+  (function latest() {
+    var lists = Array.prototype.slice.call(document.querySelectorAll('[data-latest]'));
+    if (!lists.length) return;
+    var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    function parse(s) { var d = s ? new Date(s + 'T12:00:00') : null; return d && !isNaN(d) ? d : null; }
+    function when(it) { var d = parse(it.date); return (it.dateNote ? it.dateNote + ' ' : '') + (d ? MONTHS[d.getMonth()] + ' ' + d.getFullYear() : ''); }
+    function isNew(it) { var d = parse(it.added); return !!d && (Date.now() - d.getTime()) / 864e5 <= 14; }
+    function safeUrl(u) { try { var x = new URL(u, location.href); return /^https?:$/.test(x.protocol) ? x.href : ''; } catch (e) { return ''; } }
+    function words(s) { return (s || '').split(/\s+/).filter(Boolean); }
+    function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+    fetch('AI-advances/items.json', { cache: 'no-cache' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (data) {
+        var items = (data.items || []).map(function (it, i) { return { it: it, i: i }; })
+          .sort(function (a, b) { return (b.it.date || '').localeCompare(a.it.date || '') || (a.i - b.i); })
+          .map(function (o) { return o.it; });
+        function ofKinds(kinds) { return items.filter(function (it) { return kinds.indexOf(it.kind) > -1; }); }
+        lists.forEach(function (ul) {
+          var skip = words(ul.getAttribute('data-skip'));
+          var pick = ofKinds(words(ul.getAttribute('data-latest'))).filter(function (it) { return skip.indexOf(it.id) < 0; })
+            .slice(0, Number(ul.getAttribute('data-show')) || 3);
+          if (!pick.length) return;
+          ul.textContent = '';
+          pick.forEach(function (it) {
+            var li = el('li'), meta = el('span', 'meta'), b = el('b'), href = safeUrl(it.link);
+            if (isNew(it)) meta.appendChild(el('span', 'fresh-tag', 'New'));
+            meta.appendChild(document.createTextNode([it.org, when(it), it.status].filter(Boolean).join(' \u00b7 ')));
+            if (href) { var a = el('a', null, it.name); a.href = href; a.target = '_blank'; a.rel = 'noopener'; b.appendChild(a); }
+            else b.textContent = it.name;
+            li.appendChild(meta); li.appendChild(b);
+            if (it.summary) li.appendChild(el('span', 'sum', it.summary));
+            ul.appendChild(li);
+          });
+        });
+        document.querySelectorAll('[data-when]').forEach(function (n) {
+          var id = n.getAttribute('data-when');
+          var it = items.filter(function (x) { return x.id === id; })[0];
+          if (it && it.date) n.textContent = when(it);
+        });
+        document.querySelectorAll('[data-count]').forEach(function (a) {
+          var num = a.querySelector('[data-num]');
+          if (num) num.textContent = String(ofKinds(words(a.getAttribute('data-count'))).length);
+        });
+        var up = parse(data.updated);
+        if (up) document.querySelectorAll('[data-updated]').forEach(function (n) {
+          n.textContent = ' \u00b7 updated ' + up.getDate() + ' ' + MONTHS[up.getMonth()];
+        });
+      })
+      .catch(function () { /* the copy in the page stays */ });
+  })();
+
   /* ---------- videos: fetch only when near, play one at a time ---------- */
   (function videos() {
     var vids = Array.prototype.slice.call(document.querySelectorAll('video[data-src]'));
