@@ -366,7 +366,7 @@ section { scroll-margin-top: 84px; }
 .define dd { grid-column: 2; margin: 4px 0 0; color: var(--ink-2); font-size: 15.5px; line-height: 1.55; }
 
 /* --------------------------------------------------------------------------
-   02 Technology: horizontally scrolling strands (as in ranranli.net's research)
+   03 Technology: three strands side by side (as in ranranli.net's research); sideways on tablets, stacked on phones
    -------------------------------------------------------------------------- */
 .board-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: -10px 0 4px; }
 .board-tools .follow { margin-left: auto; }
@@ -538,7 +538,7 @@ section { scroll-margin-top: 84px; }
 .strand-all:hover span[aria-hidden] { transform: translateX(3px); }
 
 /* --------------------------------------------------------------------------
-   03 Ongoing research: horizontal cards, figure on the very left
+   04 Ongoing research: horizontal cards, figure on the very left
    -------------------------------------------------------------------------- */
 .projects { display: grid; gap: 22px; }
 .project { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); width: 85%; justify-self: center; border-radius: 24px; overflow: hidden; }
@@ -558,7 +558,7 @@ section { scroll-margin-top: 84px; }
 .pubs i { color: rgba(255, 255, 255, .78); }
 
 /* --------------------------------------------------------------------------
-   04 Promise: an indexed ledger rather than a grid of cards
+   02 Promise: an indexed ledger rather than a grid of cards
    -------------------------------------------------------------------------- */
 /* the ledger and the caveat keep to the width of the research cards (85%, centred); the ledger is sheer glass */
 .ledger { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 85%; margin-inline: auto; border-radius: 30px; overflow: hidden; }
@@ -625,7 +625,7 @@ section { scroll-margin-top: 84px; }
 .partner .nobr { white-space: nowrap; }
 
 /* --------------------------------------------------------------------------
-   03 Ongoing research: the perspective paper (first) and journal outlets (last)
+   04 Ongoing research: the perspective paper (first) and journal outlets (last)
    -------------------------------------------------------------------------- */
 .paper { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 26px 40px; align-items: start; border-radius: 28px; padding: 34px 40px; }
 .outlets {
