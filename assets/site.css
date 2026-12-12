@@ -381,7 +381,7 @@ section { scroll-margin-top: 84px; }
 .define dd { grid-column: 2; margin: 4px 0 0; color: var(--ink-2); font-size: 15.5px; line-height: 1.55; }
 
 /* --------------------------------------------------------------------------
-   03 Technology: three strands side by side (as in ranranli.net's research); sideways on tablets, stacked on phones
+   02 Technology: three strands side by side (as in ranranli.net's research), each scrolling on its own; sideways on smaller screens
    -------------------------------------------------------------------------- */
 .board-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: -10px 0 4px; }
 .board-tools .follow { margin-left: auto; }
@@ -392,7 +392,9 @@ section { scroll-margin-top: 84px; }
 }
 .board-hint > span { display: inline-flex; align-items: center; gap: 10px; }
 .board-hint svg { width: 30px; height: 12px; flex: none; opacity: .8; }
-.board-tools.no-x .board-hint, .board-tools.no-x .icon-btn { display: none; }   /* nothing to scroll sideways: no hint, no arrows */
+.board-hint .hint-y svg { width: 12px; height: 20px; }
+.board-tools .hint-y, .board-tools.no-x .hint-x, .board-tools.no-x .icon-btn { display: none; }
+.board-tools.no-x .hint-y { display: inline-flex; }
 .icon-btn {
   display: inline-grid; place-items: center; width: 42px; height: 42px; flex: none;
   border-radius: 50%; border: 1px solid var(--line); cursor: pointer;
@@ -406,6 +408,7 @@ section { scroll-margin-top: 84px; }
 
 .board-wrap {
   --col: calc((min(100vw - 36px, var(--wrap)) - 2 * 18px) / 3);   /* three strands side by side */
+  --colh: min(82vh, 52rem);
   overflow-x: auto; overflow-y: hidden;
   padding: 14px var(--gutter) 30px;
   scroll-padding-inline: var(--gutter);
@@ -421,7 +424,7 @@ section { scroll-margin-top: 84px; }
 
 .strand {
   --k: var(--s1);
-  flex: 0 0 var(--col); width: var(--col);
+  flex: 0 0 var(--col); width: var(--col); height: var(--colh); min-height: 34rem;
   display: flex; flex-direction: column;
   border-radius: 24px; overflow: hidden; scroll-snap-align: start;
   background: var(--glass-deep);
@@ -443,9 +446,12 @@ section { scroll-margin-top: 84px; }
 /* since 2 Dec 2026: a short line under the strand name; the heads keep one height, which the two-line "Virtual humans and conversational agents" sets */
 .strand-sub { display: block; margin-top: 5px; font: 500 12px/1.5 var(--mono); letter-spacing: .04em; color: var(--muted); }
 .strand-head > div { min-height: 5.4rem; }
-/* since 12 Dec 2026 a strand has no scrollbar of its own: it shows one featured model, a "More" fold and the newest
-   entries from AI advances, and the three strands stretch to one height with the link to AI advances at the foot */
-.strand-body { flex: 1; padding: 18px 22px 6px; }
+/* each strand scrolls on its own (Ranran, 12 Dec 2026: keep it); the link to AI advances stays at the foot, outside the scrolling part */
+.strand-body {
+  flex: 1; overflow-y: auto; overscroll-behavior: contain;
+  padding: 18px 22px 26px;
+  scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--k) 60%, transparent) transparent;
+}
 .strand-intro { margin: 0 0 14px; color: var(--ink-2); font-size: 14.5px; line-height: 1.5; }
 .strand-body h4 { margin: 26px 0 10px; font: 500 11.5px/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--k); }
 .strand-intro + .sub-head { margin-top: 18px; }   /* "3D scenes" and "Real-time world models" inside Interactive environments */
@@ -573,7 +579,7 @@ section { scroll-margin-top: 84px; }
 .pubs i { color: rgba(255, 255, 255, .78); }
 
 /* --------------------------------------------------------------------------
-   02 Promise: an indexed ledger rather than a grid of cards
+   03 Promise: an indexed ledger rather than a grid of cards
    -------------------------------------------------------------------------- */
 /* the ledger and the caveat keep to the width of the research cards (85%, centred); the ledger is sheer glass */
 .ledger { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 85%; margin-inline: auto; border-radius: 30px; overflow: hidden; }
@@ -638,12 +644,11 @@ section { scroll-margin-top: 84px; }
 .partner dd b { font-weight: 650; color: #fff; }
 .partner dd + dd { margin-top: 10px; }   /* a little air between two partners in one group */
 .partner .nobr { white-space: nowrap; }
-/* Get involved (12 Dec 2026): three ways in, plain text on the night sky in the collaborators' columns, like Future Partners */
+/* Get involved (12 Dec 2026): three ways in, plain text on the night sky in the collaborators' columns, like Future Partners; no links (the addresses are on the promoters' cards) */
 .ways { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 0; padding: 0; text-shadow: 0 1px 12px rgba(14, 12, 48, .55); }
 .way { display: flex; flex-direction: column; align-items: flex-start; }
 .way b { font: italic 400 18px/1.3 var(--serif); color: #fff; }
-.way p { margin: 6px 0 14px; font-size: 15px; line-height: 1.55; color: rgba(255, 255, 255, .88); max-width: 24rem; }
-.way .contact-web { margin-top: auto; }
+.way p { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: rgba(255, 255, 255, .88); max-width: 24rem; }
 .paper-note a { color: #fff; text-decoration-color: rgba(255, 255, 255, .5); }
 .paper-note a:hover { text-decoration-color: #fff; }
 
@@ -835,10 +840,10 @@ section { scroll-margin-top: 84px; }
   .hero-title { letter-spacing: -.045em; }
   .define { padding: 4px 20px; }
   .board-tools .icon-btn { display: none; }
-  /* phones: the strands stack, so no strand leaves an empty screen beside a longer one */
-  .board-wrap { overflow: visible; padding: 14px var(--gutter) 0; scroll-snap-type: none; }
-  .board { flex-direction: column; width: auto; }
-  .strand { flex: none; width: auto; }
+  .board-wrap { --col: min(86vw, 30rem); --colh: auto; }
+  .strand { height: auto; min-height: 0; align-self: flex-start; }
+  .strand-body { overflow: visible; }
+  .board { align-items: flex-start; }
   .mini-grid { grid-template-columns: 1fr; }
   .ledger-item { padding: 24px 22px; grid-template-columns: 2.4rem minmax(0, 1fr); }
   .promoters, .collabs, .partners, .ways { grid-template-columns: 1fr; }

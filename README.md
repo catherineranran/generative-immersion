@@ -9,7 +9,7 @@ Promoters: Ranran Li (Max Planck Institute for the Study of Crime, Security and 
 
 | Address | File | What it is |
 |---|---|---|
-| `/` | `index.html` | Main page: 01 About, 02 Promise (moved up on 12 Dec 2026), 03 Technology (three strands side by side since 2 Dec 2026: Video generation; Interactive environments, with 3D scenes and real-time world models; Virtual humans and conversational agents; and a Follow AI advances button), 04 Ongoing research (perspective paper, two studies, journal outlets link), 05 People & connect (Promoters, Collaborators, Get involved) |
+| `/` | `index.html` | Main page: 01 About, 02 Technology (three strands side by side since 2 Dec 2026: Video generation; Interactive environments, with 3D scenes and real-time world models; Virtual humans and conversational agents; and a Follow AI advances button), 03 Promise (since 12 Dec 2026 before Ongoing research), 04 Ongoing research (perspective paper, two studies, journal outlets link), 05 People & connect (Promoters, Collaborators, Get involved) |
 | `/AI-advances/` | `AI-advances/index.html` + `items.json` | AI advances in five horizontal strands (like the Exhibition page on ranranli.net, turned on its side), under the dusk sky. `#strand-video`, `#strand-world`, `#strand-3d`, `#strand-people` and `#strand-device` open the page at that strand |
 | `/position-paper/` | `position-paper/index.html` + `assets/position-paper.js` | Position paper: a password lock (as on ranranli.net/projects/scalable-immersion), then the paper's title, authors and a preview of the Google Doc |
 | `/journals/` | `journals/index.html` | Forwards to the Generative Immersion Journal Atlas on ranranli.net |
@@ -78,7 +78,7 @@ Each project in between is an `article.project`: the figure on the left (`figure
 
 ## Videos and lists on the main page
 
-Each strand is one glass column: a featured model with its video or picture, a fold with more (`details.more`, closed by default), a Latest list and, at the foot, a link to that strand on the AI advances page. The columns are the same height, so nothing scrolls inside them; on phones they stack.
+Each strand is one glass column of fixed height that scrolls on its own: a featured model with its video or picture, a fold with more (`details.more`, closed by default) and a Latest list; at the foot, outside the scrolling part, a link to that strand on the AI advances page. On smaller screens the strands scroll sideways; on phones each keeps its full height.
 
 - **Latest lists** (since 12 Dec 2026) are filled by `assets/site.js` from `AI-advances/items.json`: the three newest entries of the kinds in `data-latest` (`video`; `world 3d`; `people`), leaving out the ids in `data-skip` (the featured models), with a New tag for 14 days after `added`. The same script fills the dates in `data-when`, the counts in the strand links (`data-count`) and the "updated" stamp. The lists written into `index.html` are a copy for visitors without JavaScript; they need no hand updates, since the page replaces them as soon as it loads. So adding an AI advance (below) also updates the main page.
 - **01 Video generation:** Seedance 2.5 (ByteDance Seed), with two more clips from the same release in the fold. The clips play straight from ByteDance Seed's official announcement (their CDN, `preload="none"` until the strand is near). If a clip ever stops loading, a link to the announcement replaces it. Seedance Space, which had its own box until 12 Dec 2026, now appears under Latest.
@@ -87,7 +87,7 @@ Each strand is one glass column: a featured model with its video or picture, a f
 
 ## People & connect
 
-Promoters, then Collaborators, then Get involved (`#join`, since 12 Dec 2026): three ways in (join the perspective paper, tell us about a study for the scoping review, collaborate or invite us), each a `mailto:` to both promoters with its own subject line. The paper card's note ("More authors to follow, you are welcome to join us") links there.
+Promoters, then Collaborators, then Get involved (`#join`, since 12 Dec 2026): three ways in (join the perspective paper, tell us about a study for the scoping review, collaborate or invite us), in plain text without links: the e-mail addresses are on the promoters' cards just above. The paper card's note ("More authors to follow, you are welcome to join us") links there.
 The Future Partners block (three groups of names) has been hidden since 12 Dec 2026, at Ranran's request; its text is in commit `ac06f59` and earlier, in `index.html` (the Future Partners heading and `dl.partners`; the styles are still in `site.css`).
 
 ## Search engines and link previews
