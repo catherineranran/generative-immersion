@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "items": [
+    {
+      "id": "happywan",
+      "name": "HappyWan",
+      "org": "Alibaba",
+      "kind": "video",
+      "date": "2026-12-08",
+      "added": "2026-12-12",
+      "summary": "Alibaba's new Wan video model: clips up to 45 s in one pass, with synced dialogue, music and on-screen text in dozens of languages, guided by up to 70 image, video and audio references.",
+      "why": "Longer single scenes with speech in a participant's own language, including German; API only, weights not released.",
+      "link": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Model Studio docs", "url": "https://www.alibabacloud.com/help/en/model-studio/happywan", "icon": "code" }
+      ],
+      "img": "https://alizila.oss-us-west-1.aliyuncs.com/uploads/2026/12/HappyWan_Image2.jpg",
+      "imgAlt": "Picture from Alibaba's HappyWan announcement",
+      "credit": "Picture: Alibaba's HappyWan announcement"
+    },
+    {
+      "id": "vidu-s3",
+      "name": "Vidu S3 (Avatar and Editing)",
+      "org": "Shengshu",
+      "kind": "people",
+      "date": "2026-12-07",
+      "added": "2026-12-12",
+      "summary": "Open-weight real-time video models: Avatar animates a portrait you can talk to, with lip sync, gestures and props; Editing restyles a live camera feed from text or references. 1080p, left- and right-eye views.",
+      "why": "A talking character a lab could run on its own GPUs; but the licence excludes the EU, UK, US and Korea without written permission.",
+      "link": "https://github.com/shengshu-ai/Vidu-S3",
+      "linkLabel": "GitHub",
+      "links": [
+        { "label": "Technical report", "url": "https://arxiv.org/abs/2612.05429", "icon": "paper" },
+        { "label": "Weights on Hugging Face", "url": "https://huggingface.co/GensPI/Vidu-S3", "icon": "code" },
+        { "label": "Try Vidu Stream Avatar", "url": "https://www.vidu.com/vidu-stream/avatar", "icon": "play" }
+      ],
+      "img": "img/vidu-s3.webp",
+      "imgAlt": "Vidu S poster: an orca in blue water behind the Vidu S logo",
+      "credit": "Picture: Vidu S3 repository on GitHub"
+    },
+    {
+      "id": "snap-specs",
+      "name": "Specs",
+      "org": "Snap",
+      "kind": "device",
+      "date": "2026-12-03",
+      "dateNote": "shipping since",
+      "added": "2026-12-12",
+      "summary": "See-through AR glasses with a full-colour display over a 51° field of view, hand tracking and an AI assistant; about 1 h of continuous AR. $2,195 / £1,995 / €2,295, shipping in the US, UK and France.",
+      "why": "Can place generated objects or prompts into a participant's real room; not sold in Germany yet, and short AR battery life.",
+      "link": "https://newsroom.snap.com/specs-start-shipping-today?lang=en-US",
+      "linkLabel": "Announcement",
+      "links": [],
+      "img": "https://images.ctfassets.net/o1znirz7lzo4/6arm6HG0OThZzs3V8D3Ask/b56dc84a2b51a131d63a13ce35a22f5d/SPECS_CORE_267693.jpg",
+      "imgAlt": "Snap Specs AR glasses",
+      "credit": "Picture: Snap Newsroom"
+    },
     {
       "id": "gemini-4-live",
       "name": "Gemini 4 Live",
@@ -118,11 +173,10 @@
       "name": "Samsung Intelligent Eyewear",
       "org": "Samsung",
       "kind": "device",
-      "status": "Announced",
-      "date": "2026-11-12",
-      "dateNote": "announced",
+      "date": "2026-12-10",
+      "dateNote": "on sale (US, Korea) since",
       "added": "2026-11-21",
-      "summary": "Gemini AI glasses without a display, made with Warby Parker and Gentle Monster: 12 MP camera, open-ear speakers, about 41 g. From $395, on sale 10 December in the US and South Korea.",
+      "summary": "Gemini AI glasses without a display, made with Warby Parker and Gentle Monster: 12 MP camera, open-ear speakers, about 41 g. From $395, on sale since 10 December in the US and South Korea.",
       "why": "Can record what a participant sees and give spoken prompts during a field study; not sold in Germany yet.",
       "link": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
       "linkLabel": "Announcement",
