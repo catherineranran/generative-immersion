@@ -721,7 +721,7 @@ section { scroll-margin-top: 84px; }
 /* the page is as wide as three cards in a strand, so the hero, the strand links and the strands share one edge */
 .adv-page { --adv-card: 300px; --adv-gap: 12px; --adv-pad: 14px; --wrap: calc(3 * var(--adv-card) + 2 * var(--adv-gap) + 2 * var(--adv-pad) + 2px); }
 
-.adv-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px 40px; align-items: end; margin-top: clamp(84px, 11vh, 110px); padding: 30px 34px; border-radius: 30px; }   /* clears the tags hanging from the nav */
+.adv-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px 40px; align-items: end; margin-top: clamp(132px, calc(11vh + 34px), 144px); padding: 30px 34px; border-radius: 30px; }   /* clears the tags hanging from the nav (three under Technology since 13 Dec 2026) */
 .adv-hero h1 { margin: 10px 0 0; font: 650 clamp(2.6rem, 6vw, 4.6rem)/.98 var(--sans); letter-spacing: -.045em; }
 .adv-hero h1 em { font: italic 400 1.05em/1 var(--serif); letter-spacing: -.02em; }
 .adv-sub { margin: 14px 0 0; max-width: 34rem; color: var(--ink-2); }
