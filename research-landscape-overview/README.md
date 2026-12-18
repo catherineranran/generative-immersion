@@ -25,7 +25,7 @@ The page is built from one file, `papers.json`. To update the page, update that 
 
 All scripts use only the Python standard library and send no e-mail address with any request. Run them from the repository root, for example `python3 research-landscape-overview/update.py`.
 
-**Page rules.** The page has no "About this map" section. Nothing on it (page text, Bridges note, nav, text rendered by `app.js`, `papers.json` meta) may link to or mention Ranran's literature maps on ranranli.net, or ranranli.net at all; the site's own nav therefore leaves out the "Journal outlets" link that other GI pages carry. Links to the site's own pages (`/research-landscape/`, `/AI-advances/`) are fine. Ranran's own Generative Immersion scoping review is a manuscript in preparation; add it only once a public record (for example a preprint DOI) exists, and check it against Crossref.
+**Page rules.** The page has no "About this map" section. Nothing on it (page text, Bridges note, nav, text rendered by `app.js`, `papers.json` meta) may link to or mention Ranran's literature maps on ranranli.net, or ranranli.net at all; the site's own nav therefore leaves out the "Journal outlets" link that other GI pages carry. The page is not in the site menu, so its nav shows Technology and Research as plain items with no hanging submenu tags (they covered the filter bar on scroll). Links to the site's own pages (`/research-landscape/`, `/AI-advances/`) are fine. Ranran's own Generative Immersion scoping review is a manuscript in preparation; add it only once a public record (for example a preprint DOI) exists, and check it against Crossref.
 
 ## Weekly procedure
 
