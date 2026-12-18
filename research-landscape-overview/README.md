@@ -1,0 +1,59 @@
+# Overview research landscape (generative immersion literature map)
+
+Live at <https://generative-immersion.com/research-landscape-overview/>. A standalone page on the Generative Immersion site that maps the research behind AI-generated immersive situations as research instruments in the behavioural sciences:
+
+- **Immersive VR as a research tool** (psychology, behavioural sciences, communication): presence, immersion and embodiment; immersive virtual environments as a method (ecological validity, experimental control); virtual humans, avatars and social presence.
+- **Generative AI that builds situations** (computing, HCI, AI): LLM-driven and generative agents; embodied conversational agents and LLM-driven virtual humans; generated voices; generated images, scenes and 3D worlds; generated video, faces and deepfakes.
+- **Applications**: conversation practice; therapy and mental health; education and language learning; health care and professional training; social and moral psychology; criminology and legal research; culture, heritage, games and places.
+
+Three bridge themes connect them: the validity of generated stimuli, LLMs as simulated participants and research assistants, and ethics, disclosure and trust.
+
+The page is built from one file, `papers.json`. To update the page, update that file and push it to `main`. It uses the site's shared look (`/assets/site.css`, `/assets/site.js`, the site's header nav) and adds only its own `style.css` and `app.js`.
+
+| File | What it is |
+|---|---|
+| `index.html`, `style.css`, `app.js` | The page. Loads D3 v7 from jsDelivr; there is no build step. |
+| `papers.json` | Every piece of data the page shows. |
+| `extract.py` | Relevance rules, theme rules (`THEMES`) and field extraction (type, method, sample, findings, authors, citation year). Adapted from the extraction code of Ranran's other literature maps. |
+| `collect.py` | First-build collection: the seed DOIs from `../research-landscape/studies.json`, the Semantic Scholar searches (`QUERIES`) and the works in `named.txt`. Caches raw records in `/tmp/gi-ov-cache`, outside the repo. |
+| `named.txt` | Foundational works added by DOI or arXiv ID; each is checked against Crossref or Semantic Scholar before it is used. |
+| `make_papers.py` | Builds `papers.json` from the cached records: inclusion rules, Crossref completion, citation links, hand theme fixes (`THEME_FIX`) and key papers (`KEY`). |
+| `update.py` | Weekly Semantic Scholar search. Writes `candidates.json` and `candidates.md` for review and never touches `papers.json`. |
+| `build.py` | Merges reviewed candidates into `papers.json`. |
+| `excluded.txt` | IDs (S + Semantic Scholar CorpusId) or DOIs reviewed and rejected. All scripts skip them. |
+| `update_state.json` | Date of the last `update.py` run. Created by the first weekly run. |
+
+All scripts use only the Python standard library and send no e-mail address with any request. Run them from the repository root, for example `python3 research-landscape-overview/update.py`.
+
+**Page rules.** The page has no "About this map" section. Nothing on it (page text, Bridges note, nav, text rendered by `app.js`, `papers.json` meta) may link to or mention Ranran's literature maps on ranranli.net, or ranranli.net at all; the site's own nav therefore leaves out the "Journal outlets" link that other GI pages carry. Links to the site's own pages (`/research-landscape/`, `/AI-advances/`) are fine. Ranran's own Generative Immersion scoping review is a manuscript in preparation; add it only once a public record (for example a preprint DOI) exists, and check it against Crossref.
+
+## Weekly procedure
+
+Written for a weekly automated worker that starts on a fresh checkout of `main`. Touch nothing outside `research-landscape-overview/`.
+
+1. **Start.** `git checkout main && git pull --rebase`.
+2. **Search.** `python3 research-landscape-overview/update.py`.
+   - The start date is `last_run` in `update_state.json` minus 30 days (before the first weekly run: 18 Dec 2026 minus 30 days). Use `--since YYYY-MM-DD` after a missed week.
+   - It reruns the 21 Semantic Scholar searches in `collect.QUERIES`. Without a key the anonymous rate limit is shared; the script waits and retries. If a search still cannot run, it is listed in `update_state.json` (`searches_not_run`) and in the output: name it in the report. Never add a personal e-mail address or name to any request.
+   - Already handled: a work is dropped when its ID, DOI or normalised title is in `papers.json`, `excluded.txt` or `candidates.json`.
+3. **Review** `candidates.json` (read `candidates.md`).
+   - **Accept** (`status: "accept"`) papers that study immersive or generated situations with people, or as instruments for research on people: immersive VR, XR or virtual humans in psychology and the behavioural sciences; generative AI (language, image, video, speech, 3D or world models) that builds or adapts situations, characters, voices, scenes or videos that people experience; their applications in conversation practice, training, therapy, education, social and moral psychology, criminology and law; and the methods, validity and ethics of generated stimuli, including LLMs as simulated participants.
+   - **Reject** (`status: "reject"`): purely technical papers without people or a research use (benchmarks, rendering, compression, detection algorithms), medical imaging and other senses of "virtual" or "generative", text-only chatbots without a situation, errata, front matter, and duplicates (another version of a listed paper). Rejected IDs go to `excluded.txt` and never come back.
+   - **Fields.** `type`, `method`, `sample`, `findings` and `summary` come from the abstract by rule. Check `findings`, `method` and `sample` against the abstract; if one is wrong, replace it with `"n/a"`. Never write a finding the abstract does not contain, and never guess a sample size. Authors, year and date come from Crossref; do not retype them.
+   - **Theme.** Check `theme` against the table in `extract.THEMES` and correct it by hand when needed.
+   - **Key papers.** Set `key: true` only for a founding work of a theme, a meta-analysis or major review, or a field-defining study in a core journal, and only after checking its DOI, authors, year, title and venue against Crossref. When in doubt, leave it false and name the paper in the report.
+4. **Merge.** `python3 research-landscape-overview/build.py`. It sets `added` and `meta.updated` to today. The page's "New this week" lists the papers whose `added` equals `meta.updated`; while `meta.updated` equals `meta.baseline` (18 Dec 2026, the first build) it shows the 12 most recently published papers.
+5. **Check** the page locally (`python3 -m http.server` from the repository root, open `/research-landscape-overview/`): no console errors; map, filters, timeline, table and detail panel work.
+6. **Commit** only `research-landscape-overview/` with the message `Overview research landscape: weekly update <YYYY-MM-DD> (<n> new papers)`, then `git fetch origin && git rebase origin/main && git push origin main`. Never force-push.
+
+No weekly schedule exists yet; until one does, "New this week" keeps showing the most recent papers of the first build.
+
+## How the first build was made (18 Dec 2026)
+
+- **Sources.** OpenAlex's free daily budget, shared by every agent on the build machine, was used up that day, so the build used Semantic Scholar and Crossref instead:
+  - seed: the DOIs of the 547 coded studies in `../research-landscape/studies.json` (545 have a DOI), each resolved in Semantic Scholar or Crossref;
+  - the 21 Semantic Scholar bulk searches in `collect.QUERIES`, most cited first, at most 70 relevant works per search above a citation floor (before 2018: 40; 2018–2022: 15; 2023: 5; 2024 on: 2);
+  - the works in `named.txt`, each checked against Crossref (title) or Semantic Scholar (arXiv);
+  - works cited by at least 6 papers of the above, when they pass `extract.relevant()`.
+- **Fields.** Abstracts from Semantic Scholar, otherwise Crossref; authors, citation years and venues from Crossref; citation counts from Semantic Scholar; citation links from Semantic Scholar and Crossref reference lists. Some publishers withhold abstracts or reference lists from both services: those papers show "n/a" findings or fewer links.
+- **Checks.** Key papers were checked against Crossref (DOI, title, year); themes of key papers were corrected by hand (`THEME_FIX` in `make_papers.py`).

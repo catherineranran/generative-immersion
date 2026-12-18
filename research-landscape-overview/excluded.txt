@@ -1,0 +1,119 @@
+# Semantic Scholar IDs (S + CorpusId) or DOIs reviewed by hand and judged off-topic (or duplicates).
+# make_papers.py and update.py skip these.
+# duplicates (another version of a listed paper)
+S276443240  # duplicate of S267412455
+S264490541  # duplicate of S270357283
+S280671751  # duplicate of S263829557
+S49354935   # 2018 preprint of S231849132
+S9154869    # manuscript version of S13893029
+S260770498  # manuscript version of S11352123
+# off-topic or text-only
+S260925901  # AutoGen: developer framework
+S258887849  # Voyager: Minecraft agent, no people
+S3772810    # Woebot: text-only chatbot
+S278601415  # digital mental health, smartphones
+S231614334  # telepsychology during COVID
+S255499631  # boredom during COVID
+S12997312   # mice in tactile VR
+S258375371  # text chatbot answers to patient questions
+S257445349  # ChatGPT in education (text)
+S269362975  # duplicate of S271088841
+S143487538  # authors' response to a target article
+S1033682    # duplicate record of the GAN paper (named version kept)
+S10319744   # duplicate record of the GAN paper (named version kept)
+S297897761  # duplicate record of the GAN paper (named version kept)
+S286787543  # duplicate record of the NeRF paper
+# language-model and image-model technical work (foundations are added by name)
+S160025533
+S246426909
+S256697342
+S246411621
+S257219404
+S252762395
+S259129398
+S255124952
+S257900969
+S258967540
+S260887105
+S273218743
+S275471465
+S258960143
+S276408182
+S258311895
+S264146255
+S259470739
+S271065021
+S268536959
+S280323111
+S290403621
+S273403654
+S281883444
+S260333873  # text chatbot for well-being
+S262083715  # text chatbot for children
+S278959847
+S222140788
+S234357997
+S209202273
+S250921216
+S243867373
+S272831774
+S280407455
+S258999776
+S258999716
+S281252174
+S281435204
+S2116555
+S270209620
+S269983395
+S266844118
+S271329438
+S282214438
+S280870430
+S273233444
+S277781678
+S278338890
+S278769703
+S262580630
+# text-only ChatGPT use, marketing, unrelated health IT
+S258426653
+S272097203
+S273346433
+S266987594
+S279567213
+S266457526
+S282865487
+S268335279
+S253564988
+S158264499
+S262201140
+S258903807
+S279202049
+S289019830
+S272075944
+S269436522
+S265503156
+S203952190
+S264186108
+S58622730
+S270765662
+S258576386
+S259133188
+S285303980
+S280649847
+S269188056
+S272548054
+S267751450
+S272014121
+S268857054
+S282064513
+S278959395
+S268297350
+S277634544
+S272827400
+S270062471
+S220267254
+S269921349
+S273640783
+S248419845
+S235216116
+S271004131
