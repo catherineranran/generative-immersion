@@ -1,0 +1,154 @@
+/* White page (Ranran, 18 Dec 2026: "make a white background"). Loaded after site.css on this page only (html.light);
+   it overrides the site's dark-glass tokens so text is dark, panels are white cards and the sky is gone.
+   The same layer sits in research-landscape-overview/light.css. */
+html.light {
+  --ink: #0f172a;
+  --ink-2: #334155;
+  --muted: #475569;
+  --faint: #64748b;
+  --line: rgba(15, 23, 42, .16);
+  --line-2: rgba(15, 23, 42, .09);
+  --glass: #ffffff;
+  --glass-deep: #ffffff;
+  --glass-2: #f1f5f9;
+  --glass-3: #e2e8f0;
+  --blur: none;
+  --edge: none;
+  --shadow: 0 1px 2px rgba(15, 23, 42, .05), 0 6px 20px rgba(15, 23, 42, .06);
+  --accent: #1d4ed8;
+  --accent-strong: #1e40af;
+  --accent-ink: #0f2a47;
+  --s1: #15803d;
+  --s2: #2563eb;
+  --s3: #7c3aed;
+  color-scheme: light;
+  background: #ffffff;
+}
+html.light body { background: #ffffff; }
+html.light .sky { display: none; }
+html.light a:hover { color: #1e3a8a; }
+html.light ::selection { background: rgba(37, 99, 235, .2); }
+html.light :focus-visible { outline-color: #1d4ed8; }
+
+/* panels: white cards with a hairline border instead of glass */
+html.light .glass, html.light .glass-clear, html.light .glass-sheer {
+  background: #ffffff; -webkit-backdrop-filter: none; backdrop-filter: none;
+  border: 1px solid var(--line); box-shadow: var(--shadow); text-shadow: none;
+}
+html.light .glass::before, html.light .glass-clear::before { display: none; }
+html.light .label b { color: var(--ink); }
+html.light .sec-title, html.light .sec-intro { text-shadow: none; }
+html.light .adv-stat { background: #f8fafc; }
+html.light .adv-hint { color: var(--muted); text-shadow: none; }
+html.light .chip { background: #ffffff; color: var(--ink); -webkit-backdrop-filter: none; backdrop-filter: none; }
+html.light .chip:hover { background: #f1f5f9; }
+html.light .btn { -webkit-backdrop-filter: none; backdrop-filter: none; }
+html.light .btn:hover { color: var(--ink); }
+html.light .btn.primary { background: #0f2a47; border-color: #0f2a47; color: #fff; }
+html.light .icon-btn { color: var(--ink); background: #f1f5f9; -webkit-backdrop-filter: none; backdrop-filter: none; }
+html.light .foot { background: #f8fafc; -webkit-backdrop-filter: none; backdrop-filter: none; border-top: 1px solid var(--line); color: var(--muted); }
+html.light .foot a { color: var(--ink-2); }
+html.light .foot a:hover { color: var(--ink); }
+
+/* nav: the same capsule, solid deep blue so its white labels stay readable on white */
+html.light .nav, html.light.lg-refract .nav {
+  background: #1d2152; -webkit-backdrop-filter: none; backdrop-filter: none;
+  border: 1px solid #1d2152; box-shadow: 0 8px 24px rgba(15, 23, 42, .18);
+}
+html.light .nav-subitem { color: #fff; }
+@media (min-width: 761px) {
+  html.light .nav-subitem {
+    background: #1d2152; -webkit-backdrop-filter: none; backdrop-filter: none;
+    border-color: #1d2152; box-shadow: 0 6px 16px rgba(15, 23, 42, .16);
+  }
+  html.light .nav-subitem:hover { background: #2c3170; }
+  html.light .nav-subitem::before { background: rgba(29, 33, 82, .5); }
+  html.light .nav-subitem[aria-current="page"], html.light .nav-subitem[aria-current="page"]:hover { background: linear-gradient(180deg, #fff, #eef2f8); border-color: rgba(15, 23, 42, .2); color: var(--accent-ink); }
+}
+
+/* ---------- this page (applications.css) on white ---------- */
+html.light .app-meta a { color: var(--accent); }
+html.light .app-search input { background: #fff; color: var(--ink); border-color: rgba(15, 23, 42, .28); }
+html.light .app-search input::placeholder { color: var(--faint); }
+html.light .app-search input:focus { background: #fff; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, .15); }
+html.light .app-views { background: #f1f5f9; }
+html.light .app-view:hover { color: var(--ink); }
+html.light .app-view[aria-pressed="true"] { background: #0f2a47; color: #fff; }
+html.light .app-colgrp::before { border-color: rgba(15, 23, 42, .5); }
+html.light .app-colgrp[aria-pressed="true"] { background: #eef2ff; color: var(--ink); }
+html.light .app-colgrp[aria-pressed="true"]::before {
+  background-color: #0f2a47; border-color: #0f2a47;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='%23ffffff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+html.light .app-colgrp:hover { background: #f1f5f9; }
+html.light .app-clear { border-color: rgba(15, 23, 42, .4); color: var(--ink); }
+html.light .app-clear:hover { background: #f1f5f9; }
+html.light .app-active-chip { background: #0f2a47; border-color: #0f2a47; color: #fff; }
+html.light .app-count { color: var(--ink-2); text-shadow: none; }
+html.light .app-count-hint { color: var(--muted); }
+
+/* table */
+html.light .app-table th, html.light .app-table td { border-bottom-color: rgba(15, 23, 42, .08); }
+html.light .app-table td { color: #1e293b; }
+html.light .app-table thead th { background: #f1f5f9; }
+html.light .app-table .r-grp th { color: var(--ink); border-bottom-color: rgba(15, 23, 42, .16); }
+html.light .app-table .r-cols th { border-bottom-color: rgba(15, 23, 42, .18); }
+html.light .app-table th.corner { border-right-color: rgba(15, 23, 42, .12); border-bottom-color: rgba(15, 23, 42, .18); }
+html.light .app-table .gs { border-left-color: rgba(15, 23, 42, .1); }
+html.light .th-sort:hover, html.light th[aria-sort] .th-sort { color: var(--ink); }
+html.light .th-sort:focus-visible { outline-color: var(--accent); }
+html.light .th-note, html.light .th-free { color: var(--faint); }
+html.light .th-filter { border-color: rgba(15, 23, 42, .22); background: #fff; color: var(--ink); }
+html.light .th-filter:hover { background: #f8fafc; border-color: rgba(15, 23, 42, .4); }
+html.light .th-filter.on { background: #0f2a47; border-color: #0f2a47; color: #fff; }
+html.light .th-filter[aria-expanded="true"] { outline-color: var(--accent); }
+html.light .app-table tbody .c-study { background: #fff; border-right-color: rgba(15, 23, 42, .1); }
+html.light .app-table tbody tr:nth-child(even) td, html.light .app-table tbody tr:nth-child(even) .c-study { background: #f8fafc; }
+html.light .app-table tbody tr:hover td, html.light .app-table tbody tr:hover .c-study { background: #eef2ff; }
+html.light .app-table .app-open { color: var(--ink); }
+html.light .app-table .app-open:focus-visible { outline-color: var(--accent); }
+html.light .app-table .app-who, html.light .app-who { color: var(--muted); }
+html.light .app-table .nr { color: var(--faint); }
+html.light .app-none { color: var(--ink) !important; }
+
+/* tags, levels, links (table and dialog) */
+html.light .app-tag { background: #e2e8f0; color: var(--ink); }
+html.light .app-tag.ghost { background: transparent; border-color: rgba(15, 23, 42, .35); color: var(--ink); }
+html.light .app-tag.p-research { background: #dbeafe; color: #1e3a8a; }
+html.light .app-tag.p-training { background: #dcfce7; color: #14532d; }
+html.light .app-tag.p-therapy { background: #ede9fe; color: #4c1d95; }
+html.light .app-level { color: var(--ink); }
+html.light .app-dots i { border-color: rgba(15, 23, 42, .55); }
+html.light .app-dots i.on { background: #0f2a47; border-color: #0f2a47; }
+html.light .app-link:hover { color: #1e3a8a; }
+
+/* column filter popover */
+html.light .col-pop { background: #fff; color: var(--ink); border-color: var(--line); box-shadow: 0 20px 48px rgba(15, 23, 42, .18); }
+html.light .col-pop-x { background: #f1f5f9; color: var(--ink); }
+html.light .col-pop-x:hover { background: #e2e8f0; }
+html.light .col-pop-find { background: #fff; color: var(--ink); border-color: rgba(15, 23, 42, .28); }
+html.light .col-pop-find::placeholder { color: var(--faint); }
+html.light .col-pop-find:focus { border-color: var(--accent); }
+html.light .col-opt:hover { background: #f1f5f9; }
+html.light .col-opt input { accent-color: #1d4ed8; }
+html.light .col-pop-foot { border-top-color: var(--line-2); }
+html.light .col-pop-foot button { color: var(--ink); }
+html.light .col-pop-foot button:hover:not(:disabled) { background: #f1f5f9; }
+html.light .col-pop-foot button.primary { background: #0f2a47; border-color: #0f2a47; color: #fff; }
+
+/* evidence map: blue shading on white; light cells keep dark numbers, dark cells (applications.js adds .dark) white ones,
+   both at least 4.5:1 */
+html.light .app-map th.row, html.light .app-map th.grp { color: var(--ink); }
+html.light .app-map th.grp { border-bottom-color: rgba(15, 23, 42, .2); }
+html.light .app-cell { background: rgba(30, 64, 175, calc(.05 + var(--a, 0) * .7)); color: var(--ink); }
+html.light .app-cell.dark { background: rgba(30, 64, 175, calc(.3 + var(--a, 0) * .7)); color: #fff; }
+html.light .app-cell.zero { color: var(--faint); background: #f8fafc; outline: 1px dashed rgba(15, 23, 42, .2); }
+html.light .app-cell:not(.zero):hover { outline: 2px solid #0f2a47; }
+
+/* dialog */
+html.light .app-dialog { color: var(--ink); }
+html.light .app-dialog::backdrop { background: rgba(15, 23, 42, .35); }
+html.light .app-dialog-inner { background: #fff; box-shadow: 0 24px 60px rgba(15, 23, 42, .25); }
+html.light .app-dl { border-top-color: var(--line); }
+html.light .app-dl dt, html.light .app-dl dd { border-bottom-color: var(--line-2); }
+html.light .app-dialog:focus, html.light .app-dialog:focus-visible { outline: none; }

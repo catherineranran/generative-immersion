@@ -8,7 +8,7 @@ Live at <https://generative-immersion.com/research-landscape-overview/>. A stand
 
 Three bridge themes connect them: the validity of generated stimuli, LLMs as simulated participants and research assistants, and ethics, disclosure and trust.
 
-The page is built from one file, `papers.json`. To update the page, update that file and push it to `main`. It uses the site's shared look (`/assets/site.css`, `/assets/site.js`, the site's header nav) and adds only its own `style.css` and `app.js`.
+The page is built from one file, `papers.json`. To update the page, update that file and push it to `main`. It uses the site's shared look (`/assets/site.css`, `/assets/site.js`, the site's header nav) and adds its own `light.css` (white background: overrides the site's dark-glass tokens, no sky image; the same layer is in `research-landscape/assets/light.css`), `style.css` and `app.js`.
 
 | File | What it is |
 |---|---|

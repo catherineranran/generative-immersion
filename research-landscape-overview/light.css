@@ -1,0 +1,67 @@
+/* White page (Ranran, 18 Dec 2026: "make a white background"). Loaded after site.css on this page only (html.light);
+   it overrides the site's dark-glass tokens so text is dark, panels are white cards and the sky is gone.
+   The same layer sits in research-landscape/assets/light.css. */
+html.light {
+  --ink: #0f172a;
+  --ink-2: #334155;
+  --muted: #475569;
+  --faint: #64748b;
+  --line: rgba(15, 23, 42, .16);
+  --line-2: rgba(15, 23, 42, .09);
+  --glass: #ffffff;
+  --glass-deep: #ffffff;
+  --glass-2: #f1f5f9;
+  --glass-3: #e2e8f0;
+  --blur: none;
+  --edge: none;
+  --shadow: 0 1px 2px rgba(15, 23, 42, .05), 0 6px 20px rgba(15, 23, 42, .06);
+  --accent: #1d4ed8;
+  --accent-strong: #1e40af;
+  --accent-ink: #0f2a47;
+  --s1: #15803d;
+  --s2: #2563eb;
+  --s3: #7c3aed;
+  color-scheme: light;
+  background: #ffffff;
+}
+html.light body { background: #ffffff; }
+html.light .sky { display: none; }
+html.light a:hover { color: #1e3a8a; }
+html.light ::selection { background: rgba(37, 99, 235, .2); }
+html.light :focus-visible { outline-color: #1d4ed8; }
+
+/* panels: white cards with a hairline border instead of glass */
+html.light .glass, html.light .glass-clear, html.light .glass-sheer {
+  background: #ffffff; -webkit-backdrop-filter: none; backdrop-filter: none;
+  border: 1px solid var(--line); box-shadow: var(--shadow); text-shadow: none;
+}
+html.light .glass::before, html.light .glass-clear::before { display: none; }
+html.light .label b { color: var(--ink); }
+html.light .sec-title, html.light .sec-intro { text-shadow: none; }
+html.light .adv-stat { background: #f8fafc; }
+html.light .adv-hint { color: var(--muted); text-shadow: none; }
+html.light .chip { background: #ffffff; color: var(--ink); -webkit-backdrop-filter: none; backdrop-filter: none; }
+html.light .chip:hover { background: #f1f5f9; }
+html.light .btn { -webkit-backdrop-filter: none; backdrop-filter: none; }
+html.light .btn:hover { color: var(--ink); }
+html.light .btn.primary { background: #0f2a47; border-color: #0f2a47; color: #fff; }
+html.light .icon-btn { color: var(--ink); background: #f1f5f9; -webkit-backdrop-filter: none; backdrop-filter: none; }
+html.light .foot { background: #f8fafc; -webkit-backdrop-filter: none; backdrop-filter: none; border-top: 1px solid var(--line); color: var(--muted); }
+html.light .foot a { color: var(--ink-2); }
+html.light .foot a:hover { color: var(--ink); }
+
+/* nav: the same capsule, solid deep blue so its white labels stay readable on white */
+html.light .nav, html.light.lg-refract .nav {
+  background: #1d2152; -webkit-backdrop-filter: none; backdrop-filter: none;
+  border: 1px solid #1d2152; box-shadow: 0 8px 24px rgba(15, 23, 42, .18);
+}
+html.light .nav-subitem { color: #fff; }
+@media (min-width: 761px) {
+  html.light .nav-subitem {
+    background: #1d2152; -webkit-backdrop-filter: none; backdrop-filter: none;
+    border-color: #1d2152; box-shadow: 0 6px 16px rgba(15, 23, 42, .16);
+  }
+  html.light .nav-subitem:hover { background: #2c3170; }
+  html.light .nav-subitem::before { background: rgba(29, 33, 82, .5); }
+  html.light .nav-subitem[aria-current="page"], html.light .nav-subitem[aria-current="page"]:hover { background: linear-gradient(180deg, #fff, #eef2f8); border-color: rgba(15, 23, 42, .2); color: var(--accent-ink); }
+}
