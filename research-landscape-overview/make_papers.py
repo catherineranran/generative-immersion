@@ -35,6 +35,7 @@ REF_MIN = 6
 REF_KEEP = set()  # CorpusIds of often-cited works kept although extract.relevant() rejects them
 
 THEME_FIX = {   # id -> theme, hand corrections of the keyword themes
+    "S276303176": "healthtrain",   # mining safety and well-being e-learning (seed of 19 Dec 2026), not therapy
     "S51626741": "eca", "S270822686": "eca",
     "S53230184": "presence", "S16049112": "presence", "S6521266": "presence", "S250101977": "presence",
     "S35492084": "presence", "S42377181": "presence", "S2465123": "presence",

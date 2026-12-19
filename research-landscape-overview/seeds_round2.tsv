@@ -1,0 +1,39 @@
+# Studies included in the second round of the Generative Immersion scoping review (searched 19 Dec 2026 in Scopus, Web of Science,
+# APA PsycInfo and the ACM Digital Library), added as seeds on 19 Dec 2026. They are not yet in ../research-landscape/studies.json;
+# collect.seed_dois() reads this file too. Columns: DOI, application area (as coded in the review), review ID.
+10.3389/frvir.2025.1610627	Other	R10012
+10.1016/j.chbah.2025.100117	Language learning	R10015
+10.3390/bs16112036	Social interaction and communication	R10159
+10.1016/j.pecinn.2025.100446	Mental health, well-being, and health behavior	R10258
+10.15666/aeer/2405_1039510419	School and university education	R10288
+10.3390/ai7080309	School and university education	R10316
+10.1145/3772318.3790379	Professional, safety, and workplace training	R10462
+10.1109/ichi69079.2026.00124	Mental health, well-being, and health behavior	R10468
+10.1145/3772318.3791760	Environments, places, and navigation	R10484
+10.3390/app16020899	School and university education	R10727
+10.21437/interspeech.2026-2197	Social interaction and communication	R10768
+10.3390/app16010189	Language learning	R10785
+10.1177/14780771261500168	Environments, places, and navigation	R10802
+10.3390/s25247610	Cultural heritage, museums, and tourism	R11136
+10.1111/jmwh.70015	Health care training and patient education	R11252
+10.3390/heritage8070280	Cultural heritage, museums, and tourism	R11255
+10.62754/ais.v6i3.482	School and university education	R11317
+10.1145/3717511.3747074	Social interaction and communication	R11404
+10.3390/info16020132	Mental health, well-being, and health behavior	R11521
+10.1145/3706598.3713661	Games, narrative, and entertainment	R11546
+10.33965/celda2025_202509c045	School and university education	R11770
+10.1145/3652988.3673958	Professional, safety, and workplace training	R11824
+10.3389/fdgth.2025.1655860	Social interaction and communication	R11877
+10.1145/3652988.3673918	Social interaction and communication	R11947
+10.1145/3640543.3645195	Mental health, well-being, and health behavior	R12133
+10.1007/s11548-024-03143-w	Environments, places, and navigation	R12200
+10.3390/jcm13185574	Mental health, well-being, and health behavior	R12217
+10.1109/tlt.2024.3451462	Mental health, well-being, and health behavior	R12409
+10.3389/fcomm.2023.1200985	Other	R12418
+10.3390/bdcc6020062	Professional, safety, and workplace training	R12582
+10.1145/3308532.3329473	Social interaction and communication	R12627
+10.1145/3543829.3543840	Social interaction and communication	R12639
+10.1145/3772318.3791037	Cultural heritage, museums, and tourism	R13086
+10.1145/3640543.3645213	Professional, safety, and workplace training	R13087
+10.1145/3710924	Other	R13130
+10.1145/3613904.3642947	School and university education	R13174

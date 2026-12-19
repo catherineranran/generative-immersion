@@ -48,6 +48,10 @@ Written for a weekly automated worker that starts on a fresh checkout of `main`.
 
 No weekly schedule exists yet; until one does, "New this week" keeps showing the most recent papers of the first build.
 
+## Update of 19 Dec 2026: second round of the scoping review
+
+The review's second search round (19 Dec 2026: Scopus, Web of Science, APA PsycInfo and the ACM Digital Library) included 36 more studies. They are listed in `seeds_round2.tsv`, which `collect.seed_dois()` reads alongside `../research-landscape/studies.json`, so a rebuild keeps them. One was already in the map (from a search); the other 35 were added as seeds with the first build's code (Semantic Scholar and Crossref records, `extract.record()` with the review's application area) and merged with `build.py`, so "New this week" lists them. Their `type`, `method`, `sample` and `findings` were checked against the abstracts: wrong values were corrected from the abstract or set to "n/a", and one theme was corrected (`THEME_FIX`). Existing papers that cite a new study (Semantic Scholar citations) were linked to it. The authors of one conference paper without authors in Crossref or Semantic Scholar come from the review's Scopus/Web of Science record.
+
 ## How the first build was made (18 Dec 2026)
 
 - **Sources.** OpenAlex's free daily budget, shared by every agent on the build machine, was used up that day, so the build used Semantic Scholar and Crossref instead:

@@ -160,7 +160,17 @@ def crossref_search(title):
 
 def seed_dois():
     st = json.load(open(os.path.join(HERE, "..", "research-landscape", "studies.json")))["studies"]
-    return [(s["doi"].lower(), s) for s in st if s.get("doi")]
+    out = [(s["doi"].lower(), s) for s in st if s.get("doi")]
+    # studies included in the review's second round (19 Dec 2026) that studies.json does not list yet
+    have = {d for d, _ in out}
+    extra = os.path.join(HERE, "seeds_round2.tsv")
+    if os.path.exists(extra):
+        for line in open(extra, encoding="utf-8"):
+            if line.strip() and not line.startswith("#"):
+                doi, area, rid = line.rstrip("\n").split("\t")[:3]
+                if doi.lower() not in have:
+                    out.append((doi.lower(), {"id": rid, "doi": doi.lower(), "area": area}))
+    return out
 
 
 def named_ids():
