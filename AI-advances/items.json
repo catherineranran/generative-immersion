@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "id": "seed-world-1",
+      "name": "Seed-World 1.0",
+      "org": "ByteDance",
+      "kind": "world",
+      "status": "Invite-only preview",
+      "date": "2026-12-16",
+      "dateNote": "announced",
+      "added": "2026-12-19",
+      "summary": "ByteDance's first announced world model: turns text or an image into a world with sound that you walk through with keys and mouse or change by typing. 720p, 24 fps, up to 60 s per session, MP4 export.",
+      "why": "A steerable scene with a logged action stream for each participant; invite-only via Volcano Engine in China for now.",
+      "link": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
+      "linkLabel": "Developer docs",
+      "links": [],
+      "img": "https://asset.ark-doc-resources.cn/images/seed-world/seed-world-kitchen.png",
+      "imgAlt": "Example kitchen scene from ByteDance's Seed-World 1.0 developer docs",
+      "credit": "Picture: ByteDance Volcano Engine Seed-World docs"
+    },
+    {
+      "id": "pixverse-v7",
+      "name": "PixVerse V7 (Omni)",
+      "org": "PixVerse",
+      "kind": "video",
+      "date": "2026-12-15",
+      "added": "2026-12-19",
+      "summary": "One continuous video of up to 60 s with sound in a single pass (beta), up to 40 shots and 2K output, guided by up to 30 images, 5 video and 5 audio references.",
+      "why": "Longer multi-shot scenes in one take, with timing set to a tenth of a second; app and API only, weights not released.",
+      "link": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Technical report", "url": "https://arxiv.org/abs/2612.25958", "icon": "paper" },
+        { "label": "GitHub", "url": "https://github.com/DAGroup-PKU/PixVerse-Omni", "icon": "github" },
+        { "label": "Try PixVerse", "url": "https://app.pixverse.ai/", "icon": "play" }
+      ],
+      "img": "https://media.pixverse.ai/asset/blog/pixverse-v7-press-cover.png?x-oss-process=style/cover-webp-large",
+      "imgAlt": "PixVerse V7 press cover",
+      "credit": "Picture: PixVerse's V7 announcement"
+    },
+    {
+      "id": "muse-video-2",
+      "name": "Muse Video 2",
+      "org": "Meta",
+      "kind": "video",
+      "date": "2026-12-16",
+      "added": "2026-12-19",
+      "summary": "Meta's new video model: 720p clips of 4 to 30 s with synced dialogue and sound, guided by image, video and voice references; clips can be extended or edited. $0.08 per second via the Meta Model API.",
+      "why": "Cheap, scriptable clips with speech and consistent characters for vignettes; EU availability not stated.",
+      "link": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Meta Newsroom", "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/", "icon": "page" }
+      ],
+      "img": "https://about.fb.com/wp-content/uploads/2026/12/Muse_Image2_Social-Share.png?w=1200",
+      "imgAlt": "Picture from Meta's Muse Image 2 and Muse Video 2 announcement",
+      "credit": "Picture: Meta Newsroom"
+    },
+    {
+      "id": "muse-realtime-voice",
+      "name": "Muse Realtime Voice",
+      "org": "Meta",
+      "kind": "people",
+      "date": "2026-12-17",
+      "added": "2026-12-19",
+      "summary": "Speech-to-speech model for spoken conversations: replies in a few hundred milliseconds, 200+ voices, 70+ languages (11 well tested, including German), and can hand hard questions to a text model mid-conversation.",
+      "why": "A configurable voice partner with set personality and wording, via API, LiveKit or Pipecat; EU availability not stated.",
+      "link": "https://research.meta.ai/blog/muse-realtime-voice",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Build with Muse", "url": "https://dev.meta.ai/", "icon": "code" }
+      ],
+      "img": "https://research.meta.ai/articles/muse-realtime-voice/social/muse-realtime-voice-social-v2.webp",
+      "imgAlt": "Header picture of Meta's Muse Realtime Voice announcement",
+      "credit": "Picture: Meta AI Research"
+    },
     {
       "id": "happywan",
       "name": "HappyWan",
@@ -57,24 +131,25 @@
       "credit": "Picture: Snap Newsroom"
     },
     {
-      "id": "gemini-4-live",
-      "name": "Gemini 4 Live",
+      "id": "gemini-live-1",
+      "name": "Gemini Live 1 and Live Duplex 1",
       "org": "Google",
       "kind": "people",
-      "status": "Preview",
-      "date": "2026-12-02",
-      "dateNote": "announced",
-      "added": "2026-12-05",
-      "summary": "Google's new real-time voice model: first audio in about 0.39 s, over 3x faster than Gemini 3.8 Live, 2,000+ voices, adjustable thinking, and it can watch a camera or screen. Developer preview.",
-      "why": "A quicker spoken conversation partner, with Live Translate for 70+ languages; preview only, and EU availability not stated.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date": "2026-12-16",
+      "added": "2026-12-19",
+      "summary": "Two voice models built on Gemini 4 Live: Live 1 for voice agents in 70+ languages, and Live Duplex 1, which sees, listens and talks at once and can answer mid-sentence (English first). 2,000+ voices.",
+      "why": "Overlapping, natural turn-taking for a spoken conversation partner; in AI Studio and the Live API, EU availability not stated.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "linkLabel": "Announcement",
       "links": [
-        { "label": "Live API docs", "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/live-api", "icon": "code" }
+        { "label": "Live API docs", "url": "https://aistudio.google.com/docs/live-api", "icon": "code" },
+        { "label": "Model card (Duplex 1)", "url": "https://deepmind.google/models/model-cards/gemini-live-duplex-1", "icon": "paper" },
+        { "label": "Model page (Live 1)", "url": "https://aistudio.google.com/docs/models/gemini-live-1", "icon": "page" },
+        { "label": "Gemini 4 Live post", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/", "icon": "page" }
       ],
-      "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
-      "imgAlt": "Header picture of Google's Gemini 4 Live and Live Translate announcement",
-      "credit": "Picture: Google's Gemini 4 Live announcement"
+      "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "imgAlt": "Header picture of Google's Gemini Live 1 and Live Duplex 1 announcement",
+      "credit": "Picture: Google's Gemini Live Duplex 1 announcement"
     },
     {
       "id": "seedance-space",
