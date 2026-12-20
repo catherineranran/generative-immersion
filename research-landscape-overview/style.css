@@ -170,3 +170,42 @@
   .ov-panel { background: #ffffff; }
 }
 .ov-page .ov-hero { margin-top: clamp(96px, calc(8vh + 28px), 112px); }   /* no submenu tags hang from this page's nav */
+
+/* select papers for export to AI agents */
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.ov-page input[type=checkbox] { width: 18px; height: 18px; margin: 0; accent-color: #db2777; cursor: pointer; flex: none; }
+.ov-page input[type=checkbox]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ov-chip:focus-visible, #tbl th button:focus-visible, .ov-panel .close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.seltools { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; }
+.seltools-h { font-size: 13px; color: var(--ink-2); }
+#tbl th.sel, #tbl td.sel { width: 44px; padding: 0; text-align: center; vertical-align: middle; }
+#tbl td.sel .selbox { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; cursor: pointer; }
+#tbl tbody tr.is-sel, #tbl tbody tr.is-sel:nth-child(even) { background: #fdf2f8; }
+#tbl tbody tr.is-sel td.sel { box-shadow: inset 3px 0 0 #db2777; }
+.selkey { color: #be185d; font-weight: 600; }
+.ov-panel .selt { margin: 4px 0 12px; min-height: 40px; padding: 6px 14px; color: var(--ink); }
+.ov-panel .selt:has(input:checked) { border-color: #db2777; background: #fdf2f8; color: #9d174d; }
+.selbar {
+  position: fixed; z-index: 70; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+  width: min(860px, calc(100vw - 24px)); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+  padding: 10px 14px; border-radius: 22px; background: #ffffff; border: 1px solid var(--line); border-top: 3px solid #db2777;
+  box-shadow: 0 10px 32px rgba(15, 23, 42, .18);
+}
+.selbar-n { font: 650 14px/1.2 var(--sans); color: var(--ink); white-space: nowrap; }
+.selbar-acts { display: flex; flex-wrap: wrap; gap: 6px; }
+.selbar .ov-chip { min-height: 38px; }
+.selbar .ov-chip.primary { background: #0f2a47; border-color: #0f2a47; color: #fff; }
+.selbar .ov-chip.primary:hover { background: #1e3a5f; }
+.selbar-msg { font: 500 12.5px var(--mono); color: #15803d; }
+.selbar-msg:empty { display: none; }
+body.has-sel .foot { padding-bottom: 96px; }
+body.has-sel .ov-panel { padding-bottom: 130px; }
+@media (max-width: 760px) {
+  .selbar { bottom: max(8px, env(safe-area-inset-bottom)); padding: 10px 12px; border-radius: 18px; gap: 8px; }
+  .selbar-acts { width: 100%; display: grid; grid-template-columns: 1fr 1fr; }
+  .selbar .ov-chip { min-height: 44px; justify-content: center; padding: 6px 10px; }
+  .selbar .ov-chip.primary { grid-column: 1 / -1; }
+  body.has-sel .foot { padding-bottom: 260px; }
+  body.has-sel .ov-panel { padding-bottom: 250px; }
+  .seltools .ov-chip { min-height: 44px; }
+}

@@ -20,7 +20,7 @@
   <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css?v=33">
   <link rel="stylesheet" href="light.css?v=1">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body class="adv-page ov-page">
   <a class="skip" href="#main">Skip to content</a>
@@ -134,16 +134,22 @@
         <div class="mapwrap">
           <canvas id="map" aria-label="Knowledge map: papers as dots clustered by theme, sized by citations. Use the table below for an accessible list."></canvas>
           <div class="tip" id="tip" hidden></div>
-          <p class="maphint">Dot size = citations (Semantic Scholar). Ringed dots = key literature. Scroll or pinch to zoom, drag to pan, click a dot for details.</p>
+          <p class="maphint">Dot size = citations (Semantic Scholar). Ringed dots = key literature. <span class="selkey">Pink check ring</span> = selected for export (select a paper in its detail panel). Scroll or pinch to zoom, drag to pan, click a dot for details.</p>
         </div>
       </div>
 
       <div class="ov-panelbox glass">
         <h2 id="table-h">Summary table</h2>
         <p class="ov-sub">Method, sample and findings are taken from each paper's abstract by rule (findings are verbatim sentences); "n/a" means the abstract does not state it or no abstract was available. Click a row for details.</p>
+        <div class="seltools" role="group" aria-label="Select papers for export">
+          <span class="seltools-h">Select papers to export for AI agents (Markdown, JSON, BibTeX):</span>
+          <button class="ov-chip" id="sel-shown" type="button">Select all shown</button>
+          <button class="ov-chip" id="sel-clear2" type="button" disabled>Clear selection</button>
+        </div>
         <div class="ov-ledger" tabindex="0" role="region" aria-labelledby="table-h">
           <table id="tbl">
             <thead><tr>
+              <th class="sel"><span class="sr-only">Select for export</span></th>
               <th data-k="year" aria-sort="descending"><button>Year</button></th>
               <th data-k="authors"><button>Authors</button></th>
               <th data-k="title"><button>Title</button></th>
@@ -172,6 +178,19 @@
     <div id="pbody"></div>
   </aside>
 
+  <div class="selbar" id="selbar" role="region" aria-label="Selected papers" hidden>
+    <span class="selbar-n" id="sel-n">0 selected</span>
+    <div class="selbar-acts">
+      <button class="ov-chip primary" id="sel-copy" type="button">Copy for AI</button>
+      <button class="ov-chip" id="sel-md" type="button">Download .md</button>
+      <button class="ov-chip" id="sel-json" type="button">Download .json</button>
+      <button class="ov-chip" id="sel-bib" type="button">Download .bib</button>
+      <button class="ov-chip" id="sel-clear" type="button">Clear</button>
+    </div>
+    <span class="selbar-msg" id="sel-msg" aria-hidden="true"></span>
+  </div>
+  <p class="sr-only" id="sel-live" aria-live="polite" aria-atomic="true"></p>
+
   <footer class="foot">
     <span>Generative Immersion &middot; <span data-year>2026</span></span>
     <span>All rights reserved. <span class="nobr">&copy; Ranran Li &amp; Botao Amber Hu</span></span>
@@ -179,6 +198,6 @@
 
   <script src="/assets/site.js?v=7" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-  <script src="app.js?v=1"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>

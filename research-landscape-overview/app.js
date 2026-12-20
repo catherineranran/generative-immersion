@@ -80,7 +80,8 @@
     $("#eyebrow").textContent = `Overview research landscape · updated ${d.meta.updated}`;
     $("#source").textContent = `Sources: ${d.meta.source}.`;
 
-    buildStory(); buildTrend(); buildNew(); buildMap(); buildControls();
+    loadSel();
+    buildStory(); buildTrend(); buildNew(); buildMap(); buildControls(); buildSelection();
         const hash = location.hash.match(/^#p=(\w+)/); if (hash && BYID.get(hash[1])) openPanel(BYID.get(hash[1]));
   }
 
@@ -209,6 +210,7 @@
     const td = state.theme && THEME[state.theme].desc;
     $("#theme-desc").hidden = !td; $("#theme-desc").textContent = td ? `${THEME[state.theme].label}: ${td}` : "";
     renderTable(); draw();
+    $("#sel-shown").textContent = `Select all shown (${fmt(filtered.length)})`;
   }
 
   // ------------------------------------------------------------------ map
@@ -310,6 +312,17 @@
       if (p.key && p._on) { ctx.globalAlpha = 1; ctx.lineWidth = 1.6 / (f.s * Math.sqrt(k)); ctx.strokeStyle = fg; ctx.beginPath(); ctx.arc(n.x, n.y, r + 1.6, 0, 6.2832); ctx.stroke(); }
     }
     ctx.globalAlpha = 1;
+    // selected for export: pink check ring with a small check badge
+    SEL.forEach((id) => {
+      const p = BYID.get(id); if (!p) return; const n = p._n, r = rad(n), u = 1 / (f.s * Math.sqrt(k));
+      ctx.globalAlpha = p._on ? 1 : 0.35; ctx.strokeStyle = SEL_COLOR; ctx.lineWidth = 2.4 * u;
+      ctx.beginPath(); ctx.arc(n.x, n.y, r + 3.4 * u + 1, 0, 6.2832); ctx.stroke();
+      const bx = n.x + (r + 2) * 0.72, by = n.y - (r + 2) * 0.72, br = 4.2 * u;
+      ctx.beginPath(); ctx.arc(bx, by, br, 0, 6.2832); ctx.fillStyle = SEL_COLOR; ctx.fill();
+      ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.3 * u; ctx.beginPath();
+      ctx.moveTo(bx - br * 0.5, by); ctx.lineTo(bx - br * 0.12, by + br * 0.4); ctx.lineTo(bx + br * 0.52, by - br * 0.38); ctx.stroke();
+    });
+    ctx.globalAlpha = 1;
     if (focus) { const n = focus._n; ctx.lineWidth = 2.2 / (f.s * k); ctx.strokeStyle = fg; ctx.beginPath(); ctx.arc(n.x, n.y, rad(n) + 3, 0, 6.2832); ctx.stroke(); }
     // theme labels
     const fs = 12.5 / (f.s * Math.min(k, 3));
@@ -340,17 +353,117 @@
       return ((x > y) - (x < y)) * d || (b.cites || 0) - (a.cites || 0);
     });
     const rows = filtered.slice(state.page * PAGE, (state.page + 1) * PAGE);
-    $("#tbl tbody").innerHTML = rows.map((p) => `<tr data-id="${p.id}">
+    $("#tbl tbody").innerHTML = rows.map((p) => `<tr data-id="${p.id}"${SEL.has(p.id) ? ' class="is-sel"' : ""}>
+      <td class="sel"><label class="selbox"><input type="checkbox" data-id="${p.id}"${SEL.has(p.id) ? " checked" : ""}><span class="sr-only">Select for export: ${esc(p.title)}</span></label></td>
       <td class="num">${p.year || NA}</td><td>${esc(p.authors)}</td><td class="ttl">${esc(p.title)}</td><td class="jr">${naCell(p.journal)}</td>
       <td>${naCell(p.discipline)}</td><td>${naCell(p.type)}</td><td class="mt">${naCell(p.method)}</td><td>${naCell(p.sample)}</td>
       <td class="fnd">${naCell(p.findings)}</td><td><span class="tag"><i style="background:var(--${p.strand})"></i>${esc(THEME[p.theme].label)}</span></td>
       <td class="num">${fmt(p.cites)}</td><td>${p.key ? '<span class="keyb">KEY</span>' : ""}</td>
       <td class="lnk">${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${p.doi ? "DOI" : "Link"}</a>` : ""}${p.zotero ? `<a href="zotero://select/library/items/${p.zotero}">Zotero</a>` : ""}</td></tr>`).join("") ||
-      '<tr><td colspan="13" class="na">No papers match these filters.</td></tr>';
-    document.querySelectorAll("#tbl tbody tr[data-id]").forEach((tr) => tr.addEventListener("click", (e) => { if (e.target.tagName !== "A") openPanel(BYID.get(tr.dataset.id)); }));
+      '<tr><td colspan="14" class="na">No papers match these filters.</td></tr>';
+    document.querySelectorAll("#tbl tbody tr[data-id]").forEach((tr) => tr.addEventListener("click", (e) => { if (e.target.tagName !== "A" && !e.target.closest("td.sel")) openPanel(BYID.get(tr.dataset.id)); }));
+    document.querySelectorAll("#tbl tbody td.sel input").forEach((cb) => cb.addEventListener("change", () => setSel(cb.dataset.id, cb.checked)));
     const pages = Math.max(1, Math.ceil(filtered.length / PAGE));
     $("#pageinfo").textContent = `Page ${state.page + 1} of ${pages}`;
     $("#prev").disabled = state.page === 0; $("#next").disabled = state.page + 1 >= pages;
+  }
+
+  // ------------------------------------------------------------ selection
+  // Papers picked for export to AI agents. Kept in localStorage by paper id; ids that are no longer in
+  // papers.json (after a weekly update) are dropped silently. Exports use only fields stored in papers.json.
+  const SEL_KEY = "gi-ov-selection-v1", SEL_COLOR = "#db2777";
+  const PAGE_URL = (document.querySelector('link[rel="canonical"]') || {}).href || location.href.split("#")[0];
+  let SEL = new Set(), BIBKEY = new Map(), msgT;
+  function loadSel() {
+    let ids = [];
+    try { ids = JSON.parse(localStorage.getItem(SEL_KEY) || "[]"); } catch (e) { ids = []; }
+    SEL = new Set((Array.isArray(ids) ? ids : []).filter((id) => BYID.has(id)));
+    saveSel();
+  }
+  function saveSel() { try { localStorage.setItem(SEL_KEY, JSON.stringify([...SEL])); } catch (e) { /* private mode: selection lasts for this visit */ } }
+  function setSel(id, on) { if (on) SEL.add(id); else SEL.delete(id); selChanged(); }
+  function selChanged(say) {
+    saveSel();
+    const n = SEL.size, txt = n + (n === 1 ? " paper" : " papers") + " selected";
+    $("#selbar").hidden = !n; document.body.classList.toggle("has-sel", n > 0);
+    $("#sel-n").textContent = n + " selected";
+    $("#sel-clear2").disabled = !n;
+    $("#sel-live").textContent = say == null ? txt : say;
+    document.querySelectorAll("#tbl tbody td.sel input").forEach((cb) => { cb.checked = SEL.has(cb.dataset.id); cb.closest("tr").classList.toggle("is-sel", cb.checked); });
+    const ps = $("#p-sel"); if (ps) ps.checked = SEL.has(ps.dataset.id);
+    draw();
+  }
+  function flash(t) { const m = $("#sel-msg"); m.textContent = t; $("#sel-live").textContent = t; clearTimeout(msgT); msgT = setTimeout(() => (m.textContent = ""), 3500); }
+  function buildSelection() {
+    // stable BibTeX keys over the whole map: surname + year + first title word, a/b/c by id on a clash
+    const base = (p) => {
+      const first = String(p.authors_full || p.authors || "").split(",")[0].replace(/et al\.?/i, "").trim().split(/\s+/).pop() || "";
+      const word = (String(p.title || "").normalize("NFD").replace(/[^\w\s]/g, "").split(/\s+/).find((w) => w.length > 3 && !/^(the|and|with|from|into|that|this|what|when|does|towards?)$/i.test(w)) || "");
+      const a = (first.normalize("NFD").replace(/[^A-Za-z]/g, "").toLowerCase() || "anon");
+      return a + (p.year || "nd") + word.replace(/[^A-Za-z0-9]/g, "").toLowerCase();
+    };
+    const groups = new Map();
+    P.slice().sort((a, b) => (a.id < b.id ? -1 : 1)).forEach((p) => { const b = base(p); if (!groups.has(b)) groups.set(b, []); groups.get(b).push(p); });
+    groups.forEach((ps, b) => ps.forEach((p, i) => BIBKEY.set(p.id, ps.length > 1 ? b + "abcdefghijklmnopqrstuvwxyz"[i % 26] + (i >= 26 ? Math.floor(i / 26) : "") : b)));
+
+    $("#sel-shown").addEventListener("click", () => { const before = SEL.size; filtered.forEach((p) => SEL.add(p.id)); selChanged(`Added ${SEL.size - before} papers; ${SEL.size} selected`); });
+    const clear = () => { SEL.clear(); selChanged("Selection cleared"); };
+    $("#sel-clear").addEventListener("click", clear); $("#sel-clear2").addEventListener("click", clear);
+    $("#sel-copy").addEventListener("click", copyMd);
+    $("#sel-md").addEventListener("click", () => download(stamp() + ".md", toMd(), "text/markdown"));
+    $("#sel-json").addEventListener("click", () => download(stamp() + ".json", toJson(), "application/json"));
+    $("#sel-bib").addEventListener("click", () => download(stamp() + ".bib", toBib(), "application/x-bibtex"));
+    selChanged("");
+  }
+  const today = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+  const stamp = () => `generative-immersion-papers-${today()}-${SEL.size}`;
+  const selPapers = () => [...SEL].map((id) => BYID.get(id)).filter(Boolean);
+  const plural = (n) => n + (n === 1 ? " paper" : " papers");
+  const v = (x) => (x == null || x === "" ? NA : String(x));
+  function toMd() {
+    const ps = selPapers();
+    const head = `# Selected papers: ${document.title}\n\nSource: ${document.title} (${PAGE_URL}), exported ${today()}, ${plural(ps.length)}. ` +
+      `Findings are sentences copied verbatim from each paper's abstract; "n/a" means the abstract does not state it (or no abstract was available). ` +
+      `Strand, theme, type, method and sample are the map's coding; citation counts are from Semantic Scholar.\n`;
+    const body = ps.map((p, i) => {
+      const ref = `${v(p.authors_full || p.authors)} (${v(p.year)}). ${v(p.title)}. *${v(p.journal)}*. ${p.doi ? "https://doi.org/" + p.doi : (p.url || "no DOI")}`;
+      const meta = `Strand: ${STRAND_LABEL[p.strand] || v(p.strand)} · Theme: ${THEME[p.theme] ? THEME[p.theme].label : v(p.theme)} · Type: ${v(p.type)} · Method: ${v(p.method)} · Sample: ${v(p.sample)} · Key literature: ${p.key ? "yes" : "no"} · Cited by: ${p.cites == null ? NA : p.cites}`;
+      let out = `${i + 1}. ${ref}\n   - ${meta}\n   - Findings (verbatim from the abstract): ${v(p.findings)}`;
+      if (p.summary && p.summary !== NA) out += `\n   - From the abstract: ${p.summary}`;
+      return out;
+    }).join("\n\n");
+    return head + "\n" + body + "\n";
+  }
+  function toJson() {
+    const ps = selPapers().map((p) => { const o = {}; Object.keys(p).forEach((k) => { if (k[0] !== "_" && k !== "citedBy") o[k] = p[k]; }); return o; });
+    return JSON.stringify({ meta: { title: document.title, url: PAGE_URL, exported: today(), count: ps.length,
+      note: "Findings are sentences copied verbatim from each paper's abstract; \"n/a\" means the abstract does not state it.", data_updated: DATA.meta.updated }, papers: ps }, null, 2) + "\n";
+  }
+  function toBib() {
+    const tex = (x) => String(x).replace(/&amp;/g, "&").replace(/\\/g, "\\textbackslash{}").replace(/([&%$#_{}])/g, "\\$1");
+    return selPapers().map((p) => {
+      const conf = /proceed|conference|symposium|workshop/i.test(p.journal || "");
+      const f = [["title", `{${tex(p.title)}}`], ["author", tex((p.authors_full || p.authors || "").split(/,\s*/).filter(Boolean).map((x) => x.replace(/\s+et al\.?$/, " and others")).join(" and "))]];
+      if (p.journal && p.journal !== NA) f.push([conf ? "booktitle" : "journal", tex(p.journal)]);
+      f.push(["year", p.year || "n.d."]);
+      if (p.doi) f.push(["doi", p.doi]); if (p.url) f.push(["url", p.url]);
+      return `@${conf ? "inproceedings" : "article"}{${BIBKEY.get(p.id)},\n` + f.map(([k, x]) => `  ${k} = {${x}}`).join(",\n") + "\n}";
+    }).join("\n\n") + "\n";
+  }
+  function download(name, text, type) {
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type: type + ";charset=utf-8" }));
+    a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    flash(`Downloaded ${plural(SEL.size)} (${name.split(".").pop()})`);
+  }
+  function copyMd() {
+    const text = toMd(), n = SEL.size;
+    const fallback = () => {
+      const ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch (e) { ok = false; } ta.remove();
+      flash(ok ? `Copied ${plural(n)}` : "Copy failed: use Download .md");
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(() => flash(`Copied ${plural(n)}`), fallback);
+    else fallback();
   }
 
   // ---------------------------------------------------------------- panel
@@ -363,6 +476,7 @@
       <span class="eyebrow" style="color:var(--${p.strand})">${esc(STRAND_LABEL[p.strand])} · ${esc(t.label)}</span>
       <h3 id="p-title">${esc(p.title)}</h3>
       <p class="by">${esc(p.authors_full || p.authors)} · ${p.year || NA} · <i>${esc(p.journal)}</i>${p.key ? ' · <span class="keyb">KEY</span>' : ""}</p>
+      <label class="ov-chip selt"><input type="checkbox" id="p-sel" data-id="${p.id}"${SEL.has(p.id) ? " checked" : ""}> Select for export</label>
       <div class="fnd" style="--k:var(--${p.strand})"><b>Key findings.</b> ${naCell(p.findings)}<small>${p.findings_source === "curated" ? "Written by hand (no abstract available)." : p.findings === NA ? "The abstract does not state findings, or there is no abstract." : "Verbatim from the abstract."}</small></div>
       <div class="acts">${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${p.doi ? "DOI: " + esc(p.doi) : "Publisher page"} ↗</a>` : ""}${p.zotero ? `<a href="zotero://select/library/items/${p.zotero}">Open in Zotero</a>` : ""}<a href="#p=${p.id}">Link to this paper</a></div>
       <dl><dt>Type</dt><dd>${naCell(p.type)}</dd><dt>Method</dt><dd>${naCell(p.method)}</dd><dt>Sample</dt><dd>${naCell(p.sample)}</dd>
@@ -371,6 +485,7 @@
       ${p.refs.length ? `<h4>Cites in this map (${p.refs.length})</h4><ul>${li(p.refs)}</ul>` : ""}
       ${p.citedBy.length ? `<h4>Cited in this map by (${p.citedBy.length})</h4><ul>${li(p.citedBy)}</ul>` : ""}`;
     document.querySelectorAll("#pbody ul button").forEach((b) => b.addEventListener("click", () => openPanel(BYID.get(b.dataset.id))));
+    $("#p-sel").addEventListener("change", (e) => setSel(p.id, e.target.checked));
     $("#panel").hidden = false; $("#pclose").focus();
   }
   function closePanel() { $("#panel").hidden = true; selected = null; draw(); }
