@@ -136,7 +136,7 @@
     let list, note;
     if (fresh.length) {
       list = fresh.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-      note = `${fresh.length} papers added in the update of ${DATA.meta.updated}.`;
+      note = `${fresh.length} papers added in the update of ${DATA.meta.updated}${fresh.length > 24 ? "; the 24 most recent are listed here" : ""}.`;
     } else {
       list = P.filter((p) => p.date).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 12);
       note = `This is the first build (${DATA.meta.baseline}), so every paper is new; shown here are the most recently published ones. Once a weekly update has added papers, this lists the papers that update added.`;
@@ -424,7 +424,7 @@
     const ps = selPapers();
     const head = `# Selected papers: ${document.title}\n\nSource: ${document.title} (${PAGE_URL}), exported ${today()}, ${plural(ps.length)}. ` +
       `Findings are sentences copied verbatim from each paper's abstract; "n/a" means the abstract does not state it (or no abstract was available). ` +
-      `Strand, theme, type, method and sample are the map's coding; citation counts are from Semantic Scholar.\n`;
+      `Strand, theme, type, method and sample are the map's coding; citation counts are from Semantic Scholar (paper ids starting with S) or OpenAlex (W).\n`;
     const body = ps.map((p, i) => {
       const ref = `${v(p.authors_full || p.authors)} (${v(p.year)}). ${v(p.title)}. *${v(p.journal)}*. ${p.doi ? "https://doi.org/" + p.doi : (p.url || "no DOI")}`;
       const meta = `Strand: ${STRAND_LABEL[p.strand] || v(p.strand)} · Theme: ${THEME[p.theme] ? THEME[p.theme].label : v(p.theme)} · Type: ${v(p.type)} · Method: ${v(p.method)} · Sample: ${v(p.sample)} · Key literature: ${p.key ? "yes" : "no"} · Cited by: ${p.cites == null ? NA : p.cites}`;
@@ -480,7 +480,7 @@
       <div class="fnd" style="--k:var(--${p.strand})"><b>Key findings.</b> ${naCell(p.findings)}<small>${p.findings_source === "curated" ? "Written by hand (no abstract available)." : p.findings === NA ? "The abstract does not state findings, or there is no abstract." : "Verbatim from the abstract."}</small></div>
       <div class="acts">${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${p.doi ? "DOI: " + esc(p.doi) : "Publisher page"} ↗</a>` : ""}${p.zotero ? `<a href="zotero://select/library/items/${p.zotero}">Open in Zotero</a>` : ""}<a href="#p=${p.id}">Link to this paper</a></div>
       <dl><dt>Type</dt><dd>${naCell(p.type)}</dd><dt>Method</dt><dd>${naCell(p.method)}</dd><dt>Sample</dt><dd>${naCell(p.sample)}</dd>
-      <dt>Discipline</dt><dd>${naCell(p.discipline)}</dd><dt>Cited by</dt><dd>${fmt(p.cites)} (Semantic Scholar)</dd><dt>Era</dt><dd>${p.era === "classic" ? "Classic (before 2018)" : "Recent (2018–2026)"}</dd></dl>
+      <dt>Discipline</dt><dd>${naCell(p.discipline)}</dd><dt>Cited by</dt><dd>${fmt(p.cites)} (${p.id[0] === "W" ? "OpenAlex" : "Semantic Scholar"})</dd><dt>Era</dt><dd>${p.era === "classic" ? "Classic (before 2018)" : "Recent (2018–2026)"}</dd></dl>
       ${p.summary && p.summary !== NA ? `<h4>From the abstract</h4><p class="abs">${esc(p.summary)}</p>` : ""}
       ${p.refs.length ? `<h4>Cites in this map (${p.refs.length})</h4><ul>${li(p.refs)}</ul>` : ""}
       ${p.citedBy.length ? `<h4>Cited in this map by (${p.citedBy.length})</h4><ul>${li(p.citedBy)}</ul>` : ""}`;

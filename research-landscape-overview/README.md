@@ -18,10 +18,10 @@ The page is built from one file, `papers.json`. To update the page, update that 
 | `collect.py` | First-build collection: the seed DOIs from `../research-landscape/studies.json`, the Semantic Scholar searches (`QUERIES`) and the works in `named.txt`. Caches raw records in `/tmp/gi-ov-cache`, outside the repo. |
 | `named.txt` | Foundational works added by DOI or arXiv ID; each is checked against Crossref or Semantic Scholar before it is used. |
 | `make_papers.py` | Builds `papers.json` from the cached records: inclusion rules, Crossref completion, citation links, hand theme fixes (`THEME_FIX`) and key papers (`KEY`). |
-| `update.py` | Weekly Semantic Scholar search. Writes `candidates.json` and `candidates.md` for review and never touches `papers.json`. |
-| `build.py` | Merges reviewed candidates into `papers.json`. |
-| `excluded.txt` | IDs (S + Semantic Scholar CorpusId) or DOIs reviewed and rejected. All scripts skip them. |
-| `update_state.json` | Date of the last `update.py` run. Created by the first weekly run. |
+| `update.py` | Weekly search on OpenAlex (Semantic Scholar only as fallback). Writes `candidates.json` and `candidates.md` for review; `--enrich` then checks the accepted papers against Crossref. Never touches `papers.json`. |
+| `build.py` | Merges reviewed and checked candidates into `papers.json`, then deletes the candidate files when nothing is pending. |
+| `excluded.txt` | IDs and DOIs reviewed and rejected, with the title after `#`. All scripts skip them; `update.py` also matches the titles. |
+| `update_state.json` | `last_run`: date of the last run in which all 21 searches ran; the next run starts from it. Also the last attempt and any searches that did not run. Commit it with every update. |
 
 All scripts use only the Python standard library and send no e-mail address with any request. Run them from the repository root, for example `python3 research-landscape-overview/update.py`.
 
@@ -36,21 +36,38 @@ Readers can tick papers (a checkbox in the first column of the summary table, or
 Written for a weekly automated worker that starts on a fresh checkout of `main`. Touch nothing outside `research-landscape-overview/`.
 
 1. **Start.** `git checkout main && git pull --rebase`.
-2. **Search.** `python3 research-landscape-overview/update.py`.
-   - The start date is `last_run` in `update_state.json` minus 30 days (before the first weekly run: 18 Dec 2026 minus 30 days). Use `--since YYYY-MM-DD` after a missed week.
-   - It reruns the 21 Semantic Scholar searches in `collect.QUERIES`. Without a key the anonymous rate limit is shared; the script waits and retries. If a search still cannot run, it is listed in `update_state.json` (`searches_not_run`) and in the output: name it in the report. Never add a personal e-mail address or name to any request.
+2. **Search.** `python3 research-landscape-overview/update.py` (about 3 minutes).
+   - It runs the 21 topic searches in `collect.QUERIES` on **OpenAlex**, in titles and abstracts, for works published since `last_run` in `update_state.json` minus 30 days. The queries are stored in Semantic Scholar's syntax; `oa_query()` turns `+` and `|` into `AND` and `OR`. Use `--since YYYY-MM-DD` for another start date.
+   - **Budget.** OpenAlex gives $0.10 a day without a key, shared by everyone on the same network address. One search costs $0.001, so a run costs about $0.02 to $0.03. The script waits 4 seconds between requests (OpenAlex refuses bursts) and prints what is left. `OPENALEX_API_KEY` raises the budget. Do not work around the limit.
+   - **Fallback.** A topic OpenAlex cannot run is tried on Semantic Scholar, a few times only. If that is refused too, the topic is listed under `searches_not_run` and `last_run` does not move, so the next run covers it: name it in the report. Candidates are saved after every topic, so an interrupted run can be started again.
+   - Never add a personal e-mail address or name to any request.
    - Already handled: a work is dropped when its ID, DOI or normalised title is in `papers.json`, `excluded.txt` or `candidates.json`.
 3. **Review** `candidates.json` (read `candidates.md`).
    - **Accept** (`status: "accept"`) papers that study immersive or generated situations with people, or as instruments for research on people: immersive VR, XR or virtual humans in psychology and the behavioural sciences; generative AI (language, image, video, speech, 3D or world models) that builds or adapts situations, characters, voices, scenes or videos that people experience; their applications in conversation practice, training, therapy, education, social and moral psychology, criminology and law; and the methods, validity and ethics of generated stimuli, including LLMs as simulated participants.
    - **Reject** (`status: "reject"`): purely technical papers without people or a research use (benchmarks, rendering, compression, detection algorithms), medical imaging and other senses of "virtual" or "generative", text-only chatbots without a situation, errata, front matter, and duplicates (another version of a listed paper). Rejected IDs go to `excluded.txt` and never come back.
-   - **Fields.** `type`, `method`, `sample`, `findings` and `summary` come from the abstract by rule. Check `findings`, `method` and `sample` against the abstract; if one is wrong, replace it with `"n/a"`. Never write a finding the abstract does not contain, and never guess a sample size. Authors, year and date come from Crossref; do not retype them.
+   - **Fields.** `type`, `method`, `sample`, `findings` and `summary` come from the abstract by rule. Check `findings`, `method` and `sample` against the abstract; if one is wrong, replace it with `"n/a"`. Never write a finding the abstract does not contain, and never guess a sample size. Each candidate carries its `abstract` for this check; `build.py` drops it. Authors, year and date come from Crossref in step 4; do not retype them.
    - **Theme.** Check `theme` against the table in `extract.THEMES` and correct it by hand when needed.
    - **Key papers.** Set `key: true` only for a founding work of a theme, a meta-analysis or major review, or a field-defining study in a core journal, and only after checking its DOI, authors, year, title and venue against Crossref. When in doubt, leave it false and name the paper in the report.
-4. **Merge.** `python3 research-landscape-overview/build.py`. It sets `added` and `meta.updated` to today. The page's "New this week" lists the papers whose `added` equals `meta.updated`; while `meta.updated` equals `meta.baseline` (18 Dec 2026, the first build) it shows the 12 most recently published papers.
-5. **Check** the page locally (`python3 -m http.server` from the repository root, open `/research-landscape-overview/`): no console errors; map, filters, timeline, table and detail panel work.
-6. **Commit** only `research-landscape-overview/` with the message `Overview research landscape: weekly update <YYYY-MM-DD> (<n> new papers)`, then `git fetch origin && git rebase origin/main && git push origin main`. Never force-push.
+4. **Check the accepted papers.** `python3 research-landscape-overview/update.py --enrich`. It compares DOI, title, first author and year with Crossref, completes authors, year, venue, date and citation links from it, and looks for missing abstracts in Crossref and Semantic Scholar.
+   - A paper that differs from Crossref is reported and not marked as checked: correct or reject it by hand. For a paper you checked yourself, set `"checked": "by hand"`.
+   - A paper without a Crossref record (arXiv DOIs are not in Crossref) keeps its OpenAlex data and is named; check it on its own page, for arXiv through the arXiv API.
+   - When an abstract was found only now, check the new `findings`, `method` and `sample` as in step 3.
+5. **Merge.** `python3 research-landscape-overview/build.py`. It refuses accepted papers that were not checked. It sets `added` and `meta.updated` to today. The page's "New this week" lists the papers whose `added` equals `meta.updated`; while `meta.updated` equals `meta.baseline` (18 Dec 2026, the first build) it shows the 12 most recently published papers.
+6. **Check** the page locally (`python3 -m http.server` from the repository root, open `/research-landscape-overview/`): no console errors; map, filters, timeline, table and detail panel work.
+7. **Commit** only `research-landscape-overview/` with the message `Overview research landscape: weekly update <YYYY-MM-DD> (<n> new papers)`, then `git fetch origin && git rebase origin/main && git push origin main`. Never force-push.
 
-No weekly schedule exists yet; until one does, "New this week" keeps showing the most recent papers of the first build.
+## Paper ids
+
+Readers' saved selections are stored by paper `id`, so **never change or reuse an id**. The first letter names the source, so ids from different sources cannot clash:
+
+- `S` + Semantic Scholar CorpusId (`S267412455`): all papers up to 19 Dec 2026, and later papers found only through the Semantic Scholar fallback;
+- `W` + number, the OpenAlex work id (`W7250340430`): papers found on OpenAlex, from 21 Dec 2026.
+
+The same paper has a different id in each source, so papers are matched by DOI first and by normalised title when there is no DOI. A paper already in the map keeps the id it has.
+
+## Update of 21 Dec 2026: first weekly run, on OpenAlex
+
+Semantic Scholar's shared anonymous rate limit stopped the first attempt, so the weekly search moved to OpenAlex. All 21 searches ran on OpenAlex for works since 18 Nov 2026. The 59 candidates from the first attempt were reviewed in the same round; OpenAlex had found 56 of them itself.
 
 ## Update of 19 Dec 2026: second round of the scoping review
 

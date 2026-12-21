@@ -27,11 +27,14 @@ def main():
     cands = json.load(open(CAND_JSON)) if os.path.exists(CAND_JSON) else []
     ids = {p["id"] for p in data["papers"]}
     accepted = [c for c in cands if c["status"] == "accept" and c["id"] not in ids]
-    rejected = [c["id"] for c in cands if c["status"] == "reject"]
+    rejected = [c for c in cands if c["status"] == "reject"]
+    unchecked = [c["id"] for c in accepted if not c.get("checked")]
+    if unchecked:
+        raise SystemExit("not checked yet, run update.py --enrich first: " + ", ".join(unchecked))
     remaining = [c for c in cands if c["status"] == "pending"]
 
     for c in accepted:
-        for k in ("status", "query", "found"):
+        for k in ("status", "query", "found", "abstract", "checked"):
             c.pop(k, None)
         if c["theme"] not in extract.THEME_STRAND:
             raise SystemExit(f"{c['id']}: unknown theme {c['theme']!r}; use an id from extract.THEMES")
@@ -53,10 +56,16 @@ def main():
         old = open(EXCLUDED).read() if os.path.exists(EXCLUDED) else ""
         have = {l.split("#")[0].strip() for l in old.splitlines()}
         with open(EXCLUDED, "a") as f:
-            for r in rejected:
-                if r not in have:
-                    f.write(r + "\n")
-    json.dump(remaining, open(CAND_JSON, "w"), ensure_ascii=False, indent=1)
+            for c in rejected:  # ID and DOI, so the paper stays out whichever source finds it again
+                for r in (c["id"], c.get("doi")):
+                    if r and r not in have:
+                        f.write(f"{r}  # {c['title']}\n")
+    if remaining:
+        json.dump(remaining, open(CAND_JSON, "w"), ensure_ascii=False, indent=1)
+    else:
+        for f in (CAND_JSON, CAND_JSON[:-4] + "md"):
+            if os.path.exists(f):
+                os.remove(f)
     print(f"merged {len(accepted)}, rejected {len(rejected)}, {len(remaining)} still pending; "
           f"papers.json has {len(data['papers'])} papers")
 

@@ -117,3 +117,252 @@ S273640783
 S248419845
 S235216116
 S271004131
+W7253407145  # Gamified Virtual Reality for Employee Wellness and Burnout Prevention
+10.1108/978-1-83742-630-020271007  # Gamified Virtual Reality for Employee Wellness and Burnout Prevention
+W7238840737  # Effects of virtual reality-based rehabilitation on upper-limb motor function and functional independence after subacute stroke: A systematic review and multilevel meta-analysis of randomized controlled trials
+10.1371/journal.pone.0363463  # Effects of virtual reality-based rehabilitation on upper-limb motor function and functional independence after subacute stroke: A systematic review and multilevel meta-analysis of randomized controlled trials
+W7252462783  # Exploring Working Memory Strategies, Real-World Resilience, and the Potential of Engaging VR
+10.21872/annual2026_18042  # Exploring Working Memory Strategies, Real-World Resilience, and the Potential of Engaging VR
+W7252858023  # Afterword: Immersed into the Metaverse: Ethnographies of Presence and Embodiment in Virtual Reality
+10.1162/pres.e.482  # Afterword: Immersed into the Metaverse: Ethnographies of Presence and Embodiment in Virtual Reality
+W7252594746  # Learning with the Avatar
+10.4324/9781003727163-32  # Learning with the Avatar
+W7252400437  # Innovation, preservation, and sustainable practices in virtual reality opera: Agency in Current, Rising and Musicofilia
+10.36253/music_tec-16842  # Innovation, preservation, and sustainable practices in virtual reality opera: Agency in Current, Rising and Musicofilia
+W7252450057  # ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting
+10.48550/arxiv.2612.22931  # ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting
+W7252394493  # ToesHaptic: Toe-Level Procedural Haptic Feedback for Foot–Object Interaction in Virtual Reality
+10.3390/s26247866  # ToesHaptic: Toe-Level Procedural Haptic Feedback for Foot–Object Interaction in Virtual Reality
+W7250348256  # Developing immersive VR experiences for space science outreach: a perspective on balancing technical and narrative design solutions
+10.3389/fimag.2026.2031563  # Developing immersive VR experiences for space science outreach: a perspective on balancing technical and narrative design solutions
+W7242227341  # Human-Like Cybernetic Avatars From a Phenomenological Perspective
+10.4324/9781003742074-16  # Human-Like Cybernetic Avatars From a Phenomenological Perspective
+W7238785586  # Through Avian Eyes: Perception, Alien Language, and Narrative Agency in VR
+10.1145/3829342.3838217  # Through Avian Eyes: Perception, Alien Language, and Narrative Agency in VR
+W7238882963  # Co-Fusion: Human-AI Avatar Sharing for Expressive Interactions
+10.1145/3829342.3838197  # Co-Fusion: Human-AI Avatar Sharing for Expressive Interactions
+W7239400912  # BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars
+10.48550/arxiv.2611.30388  # BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars
+W7237200239  # It’s in Our Hands: Comparing Tactile Physicalisation to Virtual Reality for Understanding Graphs
+10.1145/3847401.3847427  # It’s in Our Hands: Comparing Tactile Physicalisation to Virtual Reality for Understanding Graphs
+W7240250192  # Virtual Humans in Intangible Cultural Heritage Communication: A Brief Communication on Application Scenarios and Responsible Design
+10.47772/ijriss.2026.101100314  # Virtual Humans in Intangible Cultural Heritage Communication: A Brief Communication on Application Scenarios and Responsible Design
+W7252425141  # AI, Big Data, Digital Profiling, and Virtual Reality Interventions in Criminal Psychology
+10.4018/979-8-3373-7092-7.ch003  # AI, Big Data, Digital Profiling, and Virtual Reality Interventions in Criminal Psychology
+W7252437264  # Emerging Technologies in Criminal Psychology: AI, Big Data, Digital Profiling, and Virtual Reality Interventions - Advancing Behavioral Assessment, Prediction, and Rehabilitation in the Digital Age
+10.4018/979-8-3373-7092-7.ch008  # Emerging Technologies in Criminal Psychology: AI, Big Data, Digital Profiling, and Virtual Reality Interventions - Advancing Behavioral Assessment, Prediction, and Rehabilitation in the Digital Age
+W7250089597  # Introducing SMALL STEPS: A Virtual Reality Platform for First Aid Training
+10.1201/9781003671787-14  # Introducing SMALL STEPS: A Virtual Reality Platform for First Aid Training
+W7250372101  # Prototype of a Virtual Reality-Based Musical Instrument for Music Therapy at the Institute for Blind and Deaf Children of Valle del Cauca
+10.5281/zenodo.25108780  # Prototype of a Virtual Reality-Based Musical Instrument for Music Therapy at the Institute for Blind and Deaf Children of Valle del Cauca
+W7250808637  # Virtual Reality-Delivered Acceptance and Commitment Therapy (ACT-to-VR) for Depression and Anxiety in Older Adults: A Narrative Review
+W7241675955  # Measuring progress in virtual reality exposure therapy research: an outcomes and session-logging sheet
+10.5281/zenodo.24702839  # Measuring progress in virtual reality exposure therapy research: an outcomes and session-logging sheet
+W7239772601  # Virtual reality mobility for burn patients (VR-MOBILE): A within-subject clinical trial
+10.1093/pch/pxag119.055  # Virtual reality mobility for burn patients (VR-MOBILE): A within-subject clinical trial
+W7247698975  # Immersive virtual reality exposure versus conditional preoperative preparation in reducing preoperative anxiety in children: a randomised controlled trial (Preprint)
+10.2196/preprints.117774  # Immersive virtual reality exposure versus conditional preoperative preparation in reducing preoperative anxiety in children: a randomised controlled trial (Preprint)
+W7249895154  # The Biomedical Metaverse: AI-Driven Virtual Reality and Immersive Technologies for the Future of Medicine
+10.5281/zenodo.25023040  # The Biomedical Metaverse: AI-Driven Virtual Reality and Immersive Technologies for the Future of Medicine
+W7249521145  # Metaverse and Virtual Reality in Historical Learning (2000–2026): Systematic Literature Review
+10.14710/anuva.10.4.685-696  # Metaverse and Virtual Reality in Historical Learning (2000–2026): Systematic Literature Review
+W7251467269  # Towards Innovative Pedagogy: A Strategic Vision for Establishing Virtual Reality Laboratories in Indian Teacher Education Institutions under NEP 2020
+10.68504/spijsh.2026.v3.i12.45988  # Towards Innovative Pedagogy: A Strategic Vision for Establishing Virtual Reality Laboratories in Indian Teacher Education Institutions under NEP 2020
+W7252836342  # Dementia Inclusion Through Virtual Empathy Training. A Multinational VR Intervention for Dementia Awareness
+10.1002/alz71968_009453  # Dementia Inclusion Through Virtual Empathy Training. A Multinational VR Intervention for Dementia Awareness
+W7252713237  # World Models in LLM-Based Agents: Substrates, Coupling, Consumption, and Evidence
+10.20944/preprints202612.1878.v1  # World Models in LLM-Based Agents: Substrates, Coupling, Consumption, and Evidence
+W7251543873  # LLM Agents in FX Trading: Do Agents Learn from Each Other?
+W7250075331  # LLM-based agent: architecture, techniques and systems
+10.1007/s10462-026-11779-0  # LLM-based agent: architecture, techniques and systems
+W7247340862  # Laal: An Architecture for Causally-Grounded Generative Agent Simulation
+10.48550/arxiv.2612.06607  # Laal: An Architecture for Causally-Grounded Generative Agent Simulation
+W7163352822  # Design and evaluation of conversational agents based on large language models for older adults: A scoping review
+10.1016/j.ijmedinf.2026.106835  # Design and evaluation of conversational agents based on large language models for older adults: A scoping review
+W7242011118  # From housing decisions to built form: A generative-agent framework for rural settlement simulation
+10.1016/j.foar.2026.10.007  # From housing decisions to built form: A generative-agent framework for rural settlement simulation
+W7240542227  # Before Legislation Takes Effect: Generative-Agent Simulation of the Social Effects of Legislation
+10.13140/rg.2.2.12582.15688  # Before Legislation Takes Effect: Generative-Agent Simulation of the Social Effects of Legislation
+W7239740175  # DataCenterSim: A Generative Agent-Based Modeling Platform for User Simulation in Earth Observation Data Centers
+10.3390/rs18234059  # DataCenterSim: A Generative Agent-Based Modeling Platform for User Simulation in Earth Observation Data Centers
+W7223073594  # Plugging Language Models into GAMA Mobility Simulations: Generative Mode Choice Against a Real Household Travel Survey
+W7238783665  # EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection
+10.48550/arxiv.2611.27797  # EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection
+W7252628553  # Element-level traceability from LLM-assisted mixed reality inspection to BIM records in modular construction
+10.1016/j.rineng.2026.114767  # Element-level traceability from LLM-assisted mixed reality inspection to BIM records in modular construction
+W7252743455  # Integrating Mobile Robots and Virtual Reality in Engineering Education: A Proof‐of‐Concept Study of a Personalized Learning Approach
+10.1002/cae.70306  # Integrating Mobile Robots and Virtual Reality in Engineering Education: A Proof‐of‐Concept Study of a Personalized Learning Approach
+W7250711208  # Generative artificial intelligence applications for patient education: A scoping review
+10.1016/j.pec.2026.110471  # Generative artificial intelligence applications for patient education: A scoping review
+W7251939193  # Pathway Design Optimization for Digital Humanities and Multimedia Technologies in Promoting Cultural Identity of Ideological Education in Higher Education
+10.54963/dtra.v5i4.100354  # Pathway Design Optimization for Digital Humanities and Multimedia Technologies in Promoting Cultural Identity of Ideological Education in Higher Education
+W7247770749  # Digital Avatar of a Public Servant
+10.24833/2073-8420-2026-3-80-132-144  # Digital Avatar of a Public Servant
+W7242217267  # LAM-Talker: Large Avatar Model for One-shot Interactive 3D Talking Avatar Running on Cross Platforms
+10.1145/3872757  # LAM-Talker: Large Avatar Model for One-shot Interactive 3D Talking Avatar Running on Cross Platforms
+W7242300176  # Sign Language Translation and Extended Reality for Accessible Communication
+10.20944/preprints202612.0140.v1  # Sign Language Translation and Extended Reality for Accessible Communication
+W7240050221  # Where Should It Belong? Context-Aware Physical Object Arrangement in Mixed Reality
+10.1145/3829333.3847891  # Where Should It Belong? Context-Aware Physical Object Arrangement in Mixed Reality
+W7242643370  # Virtual avatar’s adequacy in extracting information through large language models from two landmark papers about video laryngoscopy
+10.1016/j.bjao.2026.100782  # Virtual avatar’s adequacy in extracting information through large language models from two landmark papers about video laryngoscopy
+W7247601916  # Quando l’intelligenza transita tra i corpi e lo spazio XR, audiovisivo e narratologia computazionale
+10.30682/annalesps2604h  # Quando l’intelligenza transita tra i corpi e lo spazio XR, audiovisivo e narratologia computazionale
+W7225830996  # Exploration Research on Intelligent Generation Application of VR Virtual Scenes Driven by Artificial Intelligence and Digitalization
+10.22214/ijraset.2026.85436  # Exploration Research on Intelligent Generation Application of VR Virtual Scenes Driven by Artificial Intelligence and Digitalization
+W7240555268  # Toward Insociety: Two Persistent LLM Agents in a Family Home, with a Distributed Body and an AR Avatar
+10.5281/zenodo.24623986  # Toward Insociety: Two Persistent LLM Agents in a Family Home, with a Distributed Body and an AR Avatar
+W7239385965  # IVEM: A Unified Evaluation Framework for AI-Driven Immersive Visualisation
+10.21203/rs.3.rs-10597829/v1  # IVEM: A Unified Evaluation Framework for AI-Driven Immersive Visualisation
+W7239359796  # OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?
+10.48550/arxiv.2611.31022  # OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?
+W7171553071  # Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in Virtual Reality
+10.1145/3859327  # Beyond Conversations: Spatially-Anchored Previews for Intent Disambiguation in LLM-Assisted Geometry Editing in Virtual Reality
+W7250398398  # Evaluation of Large Language Models in Maxillofacial Prosthetics: A Comparative Analysis of AI-Generated Responses to Maxillofacial Prosthesis Patient Questions
+10.1055/s-0046-1829989  # Evaluation of Large Language Models in Maxillofacial Prosthetics: A Comparative Analysis of AI-Generated Responses to Maxillofacial Prosthesis Patient Questions
+W7250376051  # Voices of accounting pre-service teachers from disadvantaged backgrounds on their ChatGPT experiences in accounting education
+10.70875/v10i3article9  # Voices of accounting pre-service teachers from disadvantaged backgrounds on their ChatGPT experiences in accounting education
+W7249499861  # Trends in Generative AI-Based Conversational Interventions for Nursing Students: A Scoping Review
+10.21184/jkeia.2026.11.20.7.313  # Trends in Generative AI-Based Conversational Interventions for Nursing Students: A Scoping Review
+W7242156814  # Performance of Large Language Models in Responding to Patient Queries on Pulmonary Aspergillosis
+10.1093/ofid/ofag633.567  # Performance of Large Language Models in Responding to Patient Queries on Pulmonary Aspergillosis
+W7239435765  # The Virtual Patient as a Shared Platform for Interdisciplinary Dentistry: A Narrative Review of Digital Integration, Artificial Intelligence, and Computer-Guided Treatment
+10.3390/bioengineering13121425  # The Virtual Patient as a Shared Platform for Interdisciplinary Dentistry: A Narrative Review of Digital Integration, Artificial Intelligence, and Computer-Guided Treatment
+W7237150521  # Evaluating a Large Language Model Conversational Agent for Collecting Standardized Back Pain Data: A Cross-over Study of Accuracy, Usability, and User Preference
+10.1055/a-3009-7011  # Evaluating a Large Language Model Conversational Agent for Collecting Standardized Back Pain Data: A Cross-over Study of Accuracy, Usability, and User Preference
+W7235917053  # Comparative performance of Chinese and international large language models in patient education on testicular torsion: a cross-sectional study
+10.3389/fmed.2026.1978486  # Comparative performance of Chinese and international large language models in patient education on testicular torsion: a cross-sectional study
+W7252178714  # An interpretable multimodal perception and interaction method for emotion-adaptive embodied agents
+10.1007/s10791-026-10885-5  # An interpretable multimodal perception and interaction method for emotion-adaptive embodied agents
+W7248807222  # Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis
+10.48550/arxiv.2612.09697  # Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis
+W7242626033  # AI Voice Cloning, Trust, and the Protection of Religious Communities
+10.5281/zenodo.24812235  # AI Voice Cloning, Trust, and the Protection of Religious Communities
+W7242089076  # UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis
+10.48550/arxiv.2612.00824  # UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis
+W7241664442  # Expert Neural Speech Synthesis Framework for Communication Aids
+10.1109/tcyb.2026.3756449  # Expert Neural Speech Synthesis Framework for Communication Aids
+W7250347246  # Voice Onset Time of Mandarin Stops in AI Text-to-Speech: A Comparison with Native Speakers and Korean Learners
+10.35982/jcs.118.4  # Voice Onset Time of Mandarin Stops in AI Text-to-Speech: A Comparison with Native Speakers and Korean Learners
+W7250247729  # Deepfakes and Generative AI: Challenges for Digital Trust and Information Security
+10.5281/zenodo.25036157  # Deepfakes and Generative AI: Challenges for Digital Trust and Information Security
+W7252969544  # Who Do we Trust Online? Misinformation and Perceived Trustworthiness of Real and AI generated Social Media Profile Pictures
+W7248852468  # Invisible Traits, Visible Portraits: Exploring Generative AI Visualization of Self-Reported Personality Results
+10.9728/dcs.2026.27.11.3237  # Invisible Traits, Visible Portraits: Exploring Generative AI Visualization of Self-Reported Personality Results
+W7252632979  # Deepfake Speech Detection in German: The Effects of Bona Fide Speech Sources and Synthesis Methods
+10.48550/arxiv.2612.25574  # Deepfake Speech Detection in German: The Effects of Bona Fide Speech Sources and Synthesis Methods
+W7250709419  # Audio-Conditioned H-DDCM Hardware Co-Design for Conversational Avatars Full Technical Monograph
+10.5281/zenodo.25127148  # Audio-Conditioned H-DDCM Hardware Co-Design for Conversational Avatars Full Technical Monograph
+W7247771828  # From Synthetic Media to Electoral Trust: Regulating AI and Protecting Democratic Participation in Indonesia
+10.2991/978-94-6239-871-9_13  # From Synthetic Media to Electoral Trust: Regulating AI and Protecting Democratic Participation in Indonesia
+W7247708561  # The Deepfake Coercion Paradigm: A socio-technical and legal framework for AI-amplified authority-impersonation fraud in emerging economies
+10.1016/j.ijlcj.2026.100930  # The Deepfake Coercion Paradigm: A socio-technical and legal framework for AI-amplified authority-impersonation fraud in emerging economies
+W7243063796  # From Information Literacy to AI Literacy: Reimagining the Role of Libraries in the Era of Deepfakes and Synthetic Media
+10.54606/rs.v34i1.227  # From Information Literacy to AI Literacy: Reimagining the Role of Libraries in the Era of Deepfakes and Synthetic Media
+W7241594733  # Deepfakes and the Erosion of Public Trust in Visual Media: A Literature Review
+10.5281/zenodo.24699429  # Deepfakes and the Erosion of Public Trust in Visual Media: A Literature Review
+W7242427172  # Countering the Invisible Threat: The Impact of Fake News and Deepfakes on Trust in Central Banks and the Evolution of Strategic Communication
+10.83865/rjea.2026.2.07  # Countering the Invisible Threat: The Impact of Fake News and Deepfakes on Trust in Central Banks and the Evolution of Strategic Communication
+W7252595331  # SelfMDiff: self-feedback-guided multi-modal diffusion model for gaze prediction in augmented reality
+10.3389/frvir.2026.1890642  # SelfMDiff: self-feedback-guided multi-modal diffusion model for gaze prediction in augmented reality
+W7250358821  # Deterministic Safety Constraints for LLM-Generated XR Exercise Prescriptions in Older Adults: A Phenotype-Based In Silico Evaluation
+10.3390/app162412325  # Deterministic Safety Constraints for LLM-Generated XR Exercise Prescriptions in Older Adults: A Phenotype-Based In Silico Evaluation
+W7249426800  # Fostering Sustainable Learning Practices with Generative AI, Education 4.0, and the Metaverse: Innovations in STEAM and Medical Training with the GEMSILA Architecture
+10.1201/9781003671787-10  # Fostering Sustainable Learning Practices with Generative AI, Education 4.0, and the Metaverse: Innovations in STEAM and Medical Training with the GEMSILA Architecture
+W7248878326  # Application of Virtual Reality in Music Appreciation Teaching: A Multi-Loop Dynamic Intervention Model
+10.4018/ijmbl.429797  # Application of Virtual Reality in Music Appreciation Teaching: A Multi-Loop Dynamic Intervention Model
+W7236008144  # The Future of AI & XR: How Will AI Reshape the Spatial Computing Pipeline?
+10.1145/3829341.3850002  # The Future of AI & XR: How Will AI Reshape the Spatial Computing Pipeline?
+W7236374576  # Learning in Metaverse: AI-Enhanced Immersive Education Ecosystems for Smart and Sustainable Cities
+10.1201/9781003754282-3  # Learning in Metaverse: AI-Enhanced Immersive Education Ecosystems for Smart and Sustainable Cities
+W7249903398  # Automated Detection and Reformulation of Ambiguous Educational Content Using LLM Agent-Based Evaluation: Validation Framework
+10.5815/ijmecs.2026.06.07  # Automated Detection and Reformulation of Ambiguous Educational Content Using LLM Agent-Based Evaluation: Validation Framework
+W7248754740  # Audit Feedback, Decisions, and Explanations in LLM Trading Agents
+10.3390/fi18120673  # Audit Feedback, Decisions, and Explanations in LLM Trading Agents
+W7242214918  # Do Large Language Models Adapt to Changing Payoffs? Evidence From a Repeated Two-Player Game With Four Payoff Regimes
+10.22598/pi-be/2026.2.43150  # Do Large Language Models Adapt to Changing Payoffs? Evidence From a Repeated Two-Player Game With Four Payoff Regimes
+W7242332590  # Clinician-supervised LLM assistance for autism social-skills training: profile-conditioned design and preclinical safety evaluation
+10.3389/fpsyt.2026.1945129  # Clinician-supervised LLM assistance for autism social-skills training: profile-conditioned design and preclinical safety evaluation
+W7240252060  # Automating Personality Research with LLMs
+10.31234/osf.io/kz7a9  # Automating Personality Research with LLMs
+W7236793854  # Does Tool Output Truncation Cause LLM Agents to Answer Incorrectly? A Controlled Experiment with 1,198 LLM Calls
+10.5281/zenodo.24376530  # Does Tool Output Truncation Cause LLM Agents to Answer Incorrectly? A Controlled Experiment with 1,198 LLM Calls
+W7241637897  # Assessing the communication effectiveness of AI-generated content in social commerce: an empirical study on local life services
+10.1117/12.3132804  # Assessing the communication effectiveness of AI-generated content in social commerce: an empirical study on local life services
+W7242479347  # NATURE STRUCTURES AND FABRIC MANIPULATION AS CREATIVE STIMULUS FOR FASHION STUDENTS’ PROJECTS ASSISTED BY GENERATIVE ARTIFICIAL INTELLIGENCE
+10.17501/26307413.2026.9101  # NATURE STRUCTURES AND FABRIC MANIPULATION AS CREATIVE STIMULUS FOR FASHION STUDENTS’ PROJECTS ASSISTED BY GENERATIVE ARTIFICIAL INTELLIGENCE
+W7253329449  # Ethical Considerations of AI and Virtual Reality Vis-à-Vis Fairness and Accountability: A Comparative Study of Indian and Canadian Academia
+10.1108/978-1-83742-630-020271010  # Ethical Considerations of AI and Virtual Reality Vis-à-Vis Fairness and Accountability: A Comparative Study of Indian and Canadian Academia
+W7253365733  # Ethics in Immersive: Navigating the Moral Frontier of AI and VR
+10.1108/978-1-83742-630-020271012  # Ethics in Immersive: Navigating the Moral Frontier of AI and VR
+W7253615967  # Effects of AI and VR in Building Workplace Culture
+10.1108/978-1-83742-630-020271011  # Effects of AI and VR in Building Workplace Culture
+W7252539306  # Verified, Disclosed, Interpreted: A Responsible-Use Framework for Generative AI in Digital Humanities and Literary Research
+10.5281/zenodo.25301892  # Verified, Disclosed, Interpreted: A Responsible-Use Framework for Generative AI in Digital Humanities and Literary Research
+W7252838779  # The Ontological Paradox of AI-Agent Civilization ー The Self-Generation of Hyper-S Civilization through the Absolutization of Acquisition and Victory, and the Transformation toward Generative-Resonance Ethics
+10.5281/zenodo.25387003  # The Ontological Paradox of AI-Agent Civilization ー The Self-Generation of Hyper-S Civilization through the Absolutization of Acquisition and Victory, and the Transformation toward Generative-Resonance Ethics
+W7252645826  # Deepfake and Digital Deception: A Critical Analysis of Criminal Liability under the BNS and IT Act, 2000
+W7251010067  # Reshaping the News Ecosystem Through Virtual Reality: News Production, Immersion, and Audience Engagement
+10.5281/zenodo.25151490  # Reshaping the News Ecosystem Through Virtual Reality: News Production, Immersion, and Audience Engagement
+W7250270336  # XR Academia 2025-2026: Research and Experiences in Virtual Reality, Augmented Reality, Mixed Reality, and Artificial Intelligence in Latin America and Europe
+10.5281/zenodo.25071420  # XR Academia 2025-2026: Research and Experiences in Virtual Reality, Augmented Reality, Mixed Reality, and Artificial Intelligence in Latin America and Europe
+W7250105041  # Integrating a generative AI-powered tutor agent with adaptive and fixed heuristic scaffolding: Effects on primary school students’ learning outcomes, AI literacy, dialogue depth, and human-AI dialogue transition patterns
+10.1016/j.compedu.2026.105817  # Integrating a generative AI-powered tutor agent with adaptive and fixed heuristic scaffolding: Effects on primary school students’ learning outcomes, AI literacy, dialogue depth, and human-AI dialogue transition patterns
+W7252934011  # Acceptability and Usability of Immersive Virtual Reality in Hematology Supportive Care: Single-Center Cross-Sectional Survey (Preprint)
+10.2196/preprints.118706  # Acceptability and Usability of Immersive Virtual Reality in Hematology Supportive Care: Single-Center Cross-Sectional Survey (Preprint)
+W7242566895  # Synthetic Memory and Algorithmic Afterlives in the Age of Generative AI
+10.4324/9781003415558-27  # Synthetic Memory and Algorithmic Afterlives in the Age of Generative AI
+W7242327137  # Deepfakes and Their Impact on Digital Trust: Challenges in Artificial Intelligence, Cybersecurity, and Digital Identity
+10.5281/zenodo.24744343  # Deepfakes and Their Impact on Digital Trust: Challenges in Artificial Intelligence, Cybersecurity, and Digital Identity
+W7242330154  # AI-Driven Augmented and Virtual Reality Based on Emotional Intelligence in Human–AI Collaboration
+10.1201/9781042046027-90  # AI-Driven Augmented and Virtual Reality Based on Emotional Intelligence in Human–AI Collaboration
+W7241966493  # A Conceptual Framework for Generative AI and Social Media Co-Creation in Blended Learning
+10.5281/zenodo.24722194  # A Conceptual Framework for Generative AI and Social Media Co-Creation in Blended Learning
+W7242269099  # Applications of Virtual and Augmented Reality in Interventions for Children with Autism Spectrum Disorder
+10.47772/ijriss.2026.101100644  # Applications of Virtual and Augmented Reality in Interventions for Children with Autism Spectrum Disorder
+W7250224419  # Post-2022 Developments in Augmented and Virtual Reality for Human–Computer Interaction: An Integrative Review of Immersive Computing Applications
+10.84057/ijam.2026.o8hqpn77  # Post-2022 Developments in Augmented and Virtual Reality for Human–Computer Interaction: An Integrative Review of Immersive Computing Applications
+W7252623687  # Role of generative AI in character design and animation
+10.33545/27076571.2026.v7.i12a.445  # Role of generative AI in character design and animation
+W7252990181  # Combating the deepfake paradox through integrated copyright protection, detection and governance in the AI mediated societies
+10.22271/2790-0673.2026.v6.i12a.94574  # Combating the deepfake paradox through integrated copyright protection, detection and governance in the AI mediated societies
+W7236262418  # Weaving The Natural World: Immersive and Generative Technologies for Environmental Engagement
+10.1145/3829341.3850003  # Weaving The Natural World: Immersive and Generative Technologies for Environmental Engagement
+W7241607551  # Deepfake Literacy in Education: Qualitative Thematic Review and a Tentative Framework
+10.54963/jqre.vi49.102824  # Deepfake Literacy in Education: Qualitative Thematic Review and a Tentative Framework
+W7251691449  # Methodological Characteristics of Research on Korean Language Education Using Generative AI: Focusing on Empirical Research Design, Educational Effectiveness Verification, and Research Reproducibility
+10.21716/tkfl.84.18  # Methodological Characteristics of Research on Korean Language Education Using Generative AI: Focusing on Empirical Research Design, Educational Effectiveness Verification, and Research Reproducibility
+W7241577104  # A Review of Design-Based Research Frameworks for Generative AI-empowered Game-based Learning
+10.62051/jedss.v1n7.07  # A Review of Design-Based Research Frameworks for Generative AI-empowered Game-based Learning
+W7240072703  # The role of trust in faculty adoption of generative AI, a grounded theory study through the stimulus organism response lens
+10.1016/j.ijedro.2026.100617  # The role of trust in faculty adoption of generative AI, a grounded theory study through the stimulus organism response lens
+W7239812300  # Integrating Generative AI and Augmented Reality for Interactive Historical Roleplay in Secondary Education
+10.5281/zenodo.24524042  # Integrating Generative AI and Augmented Reality for Interactive Historical Roleplay in Secondary Education
+W7239892474  # Ethical Risks and Human–AI Collaboration in Generative AI–Enabled Video Advertising Workflow: A Marketer-Centric Perspective
+10.4018/979-8-3373-9584-5.ch012  # Ethical Risks and Human–AI Collaboration in Generative AI–Enabled Video Advertising Workflow: A Marketer-Centric Perspective
+W7238772155  # Exploiting AI Vulnerabilities: The Deepfake Threat to Cybersecurity, Privacy, and Trust
+10.1201/9781003630579-5  # Exploiting AI Vulnerabilities: The Deepfake Threat to Cybersecurity, Privacy, and Trust
+W7237343208  # Dreamstate Integration and Synthetic Experience Modulation: A Conceptual Architecture for Synthetic Vision, Immersive Perception, and Adaptive Dream Interfaces
+10.5281/zenodo.24416293  # Dreamstate Integration and Synthetic Experience Modulation: A Conceptual Architecture for Synthetic Vision, Immersive Perception, and Adaptive Dream Interfaces
+W7237105992  # AI-Powered Conversational Agents in Language Education: a Systematic Literature Review of Primary and Secondary Education
+10.1007/s10758-026-10061-0  # AI-Powered Conversational Agents in Language Education: a Systematic Literature Review of Primary and Secondary Education
+W7237258935  # Can Generative AI Answer Questions on Specific Library-Related Content? A study on Generative AI Capabilities in Crea ting Content for Library Social Media Posts
+10.21900/j.alise.2026.2567  # Can Generative AI Answer Questions on Specific Library-Related Content? A study on Generative AI Capabilities in Crea ting Content for Library Social Media Posts
+W7252887476  # Preparing the Whole Speaker: A Researcher-Facing Framework for Supporting Non-Native English Speakers Across the AI-Enhanced VR Research Pipeline
+10.7264/rryh4109  # Preparing the Whole Speaker: A Researcher-Facing Framework for Supporting Non-Native English Speakers Across the AI-Enhanced VR Research Pipeline
+W7250347624  # THE POTENTIAL OF VIRTUAL AND AUGMENTED REALITY TECHNOLOGIES IN TEACHING MILITARY ENGLISH
+10.69682/arti.2026.93(6).154-158  # THE POTENTIAL OF VIRTUAL AND AUGMENTED REALITY TECHNOLOGIES IN TEACHING MILITARY ENGLISH
+W7252636790  # Virtual Reality as a Tool for Enhancing Interview Readiness in Transition-Age Individuals With Autism Spectrum Disorder
+W7252727276  # Glass-Box: A Conceptual Framework for Pedagogically Grounded and Transparent Immersive Language Learning
+10.20944/preprints202612.1695.v1  # Glass-Box: A Conceptual Framework for Pedagogically Grounded and Transparent Immersive Language Learning
+W7250199853  # AUTOMATED GENERATION OF 3D EDUCATIONAL RESOURCES USING AI FOR IMMERSIVE LEARNING ENVIRONMENTS
+10.33965/celda2026_202607c044  # AUTOMATED GENERATION OF 3D EDUCATIONAL RESOURCES USING AI FOR IMMERSIVE LEARNING ENVIRONMENTS
+W7250073873  # AI-Assisted Generation of 3D Educational Simulations for Algorithm and Data Structure Concepts in an Immersive Learning Environment
+10.1201/9781003671787-9  # AI-Assisted Generation of 3D Educational Simulations for Algorithm and Data Structure Concepts in an Immersive Learning Environment
+W7252483349  # Use of Virtual Reality and Robotics in Individualised Rehabilitation
+10.37506/n0pgc287  # Use of Virtual Reality and Robotics in Individualised Rehabilitation
+W7250745929  # Artificial intelligence in therapy: from predictive analytics to conversational agents
+10.33920/med-12-2611-07  # Artificial intelligence in therapy: from predictive analytics to conversational agents
+S297702222  # Integrating Agentic AI and Spatial Computing for Adaptive Neurodevelopmental VR Therapy
+S295992579  # Posthuman entanglements of digital fashion: Harriet Davey’s virtual avatars
+10.1386/csfb_00125_1  # Posthuman entanglements of digital fashion: Harriet Davey’s virtual avatars
