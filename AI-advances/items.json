@@ -1,6 +1,175 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "id": "martel",
+      "name": "Martel",
+      "org": "World Labs (AMD)",
+      "kind": "3d",
+      "status": "Research demo",
+      "date": "2026-12-21",
+      "dateNote": "announced",
+      "added": "2026-12-22",
+      "summary": "Turns one image or a top-down map into a lasting 3D world: a 10-metre block in about a minute, or whole streets and furnished homes, as Gaussian splats or as meshes you can relight and edit. Built on Atlas.",
+      "why": "Change one thing, such as a tree or an alley, and the rest of the world stays as it was; demos run in the browser, no public tool or API announced yet.",
+      "link": "https://worldlabs.ai/blog/martel",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Technical report", "url": "https://wlt-ai-cdn.art/martel/assets/tech-report/261221/martel.pdf", "icon": "paper" },
+        { "label": "World Labs is joining AMD", "url": "https://worldlabs.ai/blog/amd-announcement", "icon": "page" }
+      ],
+      "img": "https://worldlabs.ai/images/martel-og.jpg",
+      "imgAlt": "Martel announcement picture: a hillside with a tree and a castle, partly built from small cubes",
+      "credit": "Picture: World Labs' Martel announcement"
+    },
+    {
+      "id": "gpt-live-1-2",
+      "name": "GPT-Live-1.2",
+      "org": "OpenAI",
+      "kind": "people",
+      "date": "2026-12-18",
+      "added": "2026-12-22",
+      "summary": "Voice model that listens, speaks and sees at the same time: it follows live camera video or a shared phone screen while you talk. In ChatGPT and the OpenAI API, with 40 API voices.",
+      "why": "A spoken partner that can react to what participants show or do; developers can set how quickly it answers.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "linkLabel": "Announcement",
+      "links": [],
+      "img": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=800&h=450&fit=fill&fm=webp",
+      "imgAlt": "A person points a phone at a cup on a wooden table, with the words Live video in ChatGPT Voice",
+      "credit": "Picture: OpenAI's GPT-Live-1.2 announcement"
+    },
+    {
+      "id": "xmax-x2-2",
+      "name": "Xmax X2.2",
+      "org": "Xmax AI",
+      "kind": "people",
+      "date": "2026-12-18",
+      "added": "2026-12-22",
+      "summary": "Changes live camera video as it streams, with about 0.2 s delay: swaps the person for another character, or changes clothes, background or style, with lips and eyes following the speaker. Up to 1080p.",
+      "why": "The same live confederate can appear as different people; about $6 per hour, with SDKs for web, phones and Unity.",
+      "link": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Developer docs", "url": "https://platform.xmax.ai/docs", "icon": "code" }
+      ]
+    },
+    {
+      "id": "inkling-interaction",
+      "name": "Inkling Interaction",
+      "org": "Thinking Machines Lab",
+      "kind": "people",
+      "status": "Preview",
+      "date": "2026-12-17",
+      "added": "2026-12-22",
+      "summary": "Always-on model for live voice, video and screen sharing: it speaks up or stays quiet depending on what is going on, and works on tasks in the background while it keeps talking.",
+      "why": "A conversation partner whose timing and manner can be set by instruction; open to try in the playground, API by waitlist.",
+      "link": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "linkLabel": "Announcement",
+      "links": [],
+      "img": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+      "imgAlt": "A person on a red sofa talks to a laptop, from the Inkling Interaction announcement",
+      "credit": "Picture: Thinking Machines Lab's announcement"
+    },
+    {
+      "id": "seedance-2-6",
+      "name": "Seedance 2.6",
+      "org": "ByteDance Seed",
+      "kind": "video",
+      "date": "2026-12-16",
+      "added": "2026-12-22",
+      "summary": "Follow-up to Seedance 2.5: clips of 4 to 30 s with sound in up to 4K, from text and up to 50 image, video and sound references. Follows detailed prompts and fast movement more closely; a cheaper Flash version goes up to 1080p.",
+      "why": "Tighter control over who does what, and when, in a scripted scene; clips can be edited or extended.",
+      "link": "https://dreamina.capcut.com/seedance/seedance-2-6",
+      "linkLabel": "Model page",
+      "links": [
+        { "label": "Developer docs", "url": "https://docs.byteplus.com/en/docs/modelark/seedance-2-6", "icon": "code" },
+        { "label": "Launch talk (Chinese)", "url": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh", "icon": "page" }
+      ]
+    },
+    {
+      "id": "happyoyster-1-5",
+      "name": "HappyOyster 1.5",
+      "org": "Alibaba",
+      "kind": "world",
+      "date": "2026-12-15",
+      "added": "2026-12-22",
+      "summary": "Real-time world model: type an instruction and the running scene changes in about a second. Takes text, images and voice, and streams 720p video with sound for over 3 minutes.",
+      "why": "Events can be triggered mid-scene while a participant is in it; open to try on the website, API for this version still to come.",
+      "link": "https://www.qbitai.com/2026/12/517377.html",
+      "linkLabel": "Alibaba's announcement, carried by QbitAI (Chinese)",
+      "links": [
+        { "label": "Try HappyOyster", "url": "https://www.happyoyster.com/", "icon": "world" }
+      ]
+    },
+    {
+      "id": "kling-4-5",
+      "name": "Kling 4.5 Preview",
+      "org": "Kling AI (Kuaishou)",
+      "kind": "video",
+      "status": "Preview",
+      "date": "2026-12-14",
+      "added": "2026-12-22",
+      "summary": "Up to 45 s of video with dialogue, music and sound in one pass, from prompts of up to 16,000 tokens. Characters listen, pause and react to one another; 480p drafts before the final 1080p render.",
+      "why": "Longer dialogue scenes with natural reactions, in more languages; for paying subscribers, API for selected companies and developers.",
+      "link": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "linkLabel": "Announcement",
+      "links": [],
+      "img": "img/kling-4-5.webp",
+      "imgAlt": "Kling 4.5 Preview announcement picture: a figure in front of a glowing mountain",
+      "credit": "Picture: Kling AI's announcement"
+    },
+    {
+      "id": "seed3d-3",
+      "name": "Seed3D 3.0",
+      "org": "ByteDance Seed",
+      "kind": "3d",
+      "date": "2026-12-14",
+      "added": "2026-12-22",
+      "summary": "Makes detailed 3D objects from one to six pictures, with up to 8K textures; single parts can be refined without redoing the rest. Fast drafts take around ten seconds, fine detail several minutes.",
+      "why": "Matched props for a scene, such as the same object with one part changed; the API is announced but not open yet.",
+      "link": "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control",
+      "linkLabel": "Announcement",
+      "links": [],
+      "img": "img/seed3d-3.webp",
+      "imgAlt": "A 3D-printed blue warrior figure made with Seed3D 3.0, with close-ups of its details",
+      "credit": "Picture: ByteDance Seed's Seed3D 3.0 announcement"
+    },
+    {
+      "id": "sensenova-realita",
+      "name": "SenseNova-Realita V1.0",
+      "org": "SenseTime",
+      "kind": "people",
+      "date": "2026-12-10",
+      "added": "2026-12-22",
+      "summary": "Open-weight avatar model: from one picture of a character it generates speech and movement together in real time, steered by text or by recorded audio. Built on MiniMax H3.",
+      "why": "A virtual person a lab could run on its own GPUs; but in the EU, UK, US and South Korea, use needs MiniMax's approval.",
+      "link": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "linkLabel": "Model card",
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/OpenSenseNova/SenseNova-Realita", "icon": "github" },
+        { "label": "MiniMax H3 licence", "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE", "icon": "paper" },
+        { "label": "Demos", "url": "https://www.sensenova.ai/realita", "icon": "play" }
+      ]
+    },
+    {
+      "id": "micro-world-2",
+      "name": "Micro-World 2",
+      "org": "AMD",
+      "kind": "world",
+      "date": "2026-10-21",
+      "added": "2026-12-22",
+      "summary": "AMD's open world model: starts from an image and a text prompt and streams about a minute of video that responds to keyboard and mouse, in real time on one AMD data-centre GPU. Low resolution (352×640).",
+      "why": "Weights, training data and code are all public, so a lab can inspect, adapt and rerun the same model.",
+      "link": "https://rocm.blogs.amd.com/artificial-intelligence/Micro-World-V2/README.html",
+      "linkLabel": "Announcement",
+      "links": [
+        { "label": "Weights", "url": "https://huggingface.co/amd/Micro-World-2", "icon": "code" },
+        { "label": "GitHub", "url": "https://github.com/AMD-AGI/Micro-World", "icon": "github" }
+      ],
+      "img": "https://rocm.blogs.amd.com/_images/artificial-intelligence-Micro-World-V2-images-micro_world2_thumbnail.webp",
+      "imgAlt": "Illustration from AMD's Micro-World 2 post: a castle surrounded by screens showing generated scenes",
+      "credit": "Picture: AMD ROCm Blogs"
+    },
     {
       "id": "seed-world-1",
       "name": "Seed-World 1.0",
