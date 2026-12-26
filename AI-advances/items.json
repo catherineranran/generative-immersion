@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-26",
   "items": [
+    {
+      "id": "hy-world-3",
+      "name": "Hy World 3",
+      "org": "Tencent Hunyuan",
+      "kind": "3d",
+      "date": "2026-12-22",
+      "dateNote": "announced",
+      "added": "2026-12-26",
+      "summary": "Turns text, one or more images or a panorama into an explorable 3D world: an 8K panorama, then a Gaussian-splat scene, with foreground objects as separate meshes that can be moved in Blender.",
+      "why": "Move one object without rebuilding the room; hosted tool needs a Tencent login, no weights yet (HY-World 2.0 stays open).",
+      "link": "https://3d-models.hunyuan.tencent.com/world/",
+      "linkLabel": "Project page",
+      "links": [
+        { "label": "Try it (Tencent login)", "url": "https://3d.hunyuan.tencent.com/sceneTo3D", "icon": "world" },
+        { "label": "Announcement on X", "url": "https://x.com/TencentHunyuan/status/2135300770920833390", "icon": "page" },
+        { "label": "HY-World 2.0 (open) on GitHub", "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0", "icon": "github" }
+      ]
+    },
     {
       "id": "martel",
       "name": "Martel",
@@ -606,25 +624,6 @@
       "img": "https://www.worldlabs.ai/images/nov12-thumbnail.jpg",
       "imgAlt": "Picture from World Labs' Marble announcement: the ruins of a Roman amphitheatre under a blue sky",
       "credit": "Picture: World Labs' Marble announcement"
-    },
-    {
-      "id": "hy-world-2",
-      "name": "HY-World 2.0",
-      "org": "Tencent Hunyuan",
-      "kind": "3d",
-      "date": "2026-04-16",
-      "added": "2026-10-31",
-      "summary": "Turns text or a single image into a 3D world, or rebuilds one from photos or video, and outputs meshes and Gaussian splats that can go into a game engine.",
-      "why": "Released openly on GitHub and Hugging Face, so a lab can run it on its own machines and keep the exact version.",
-      "link": "https://github.com/Tencent-Hunyuan/HY-World-2.0",
-      "linkLabel": "GitHub",
-      "links": [
-        { "label": "Technical report", "url": "https://arxiv.org/abs/2604.14268", "icon": "paper" },
-        { "label": "Model on Hugging Face", "url": "https://huggingface.co/tencent/HY-World-2.0", "icon": "code" }
-      ],
-      "img": "img/hy-world-2.webp",
-      "imgAlt": "HY-World 2.0 teaser: generated worlds in glass bubbles around the model's name",
-      "credit": "Picture: teaser from Tencent's HY-World 2.0 repository"
     },
     {
       "id": "meshy-7",
